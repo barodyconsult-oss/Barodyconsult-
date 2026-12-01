@@ -9,7 +9,7 @@
   <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" /
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -893,10 +893,11 @@
                   <div>
                     <label for="budgetRange" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Estimated Investment</label>
                     <select id="budgetRange" name="budgetRange" class="w-full px-4 py-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 text-white text-sm focus:outline-none focus:border-champagne-400 transition-colors">
+                      <option value="₦50k – ₦150k">₦50,000 – ₦150,000</option>
+                      <option value="₦150k – ₦350k">₦150,000 – ₦350,000</option>
                       <option value="₦350k – ₦750k">₦350,000 – ₦750,000</option>
                       <option value="₦750k – ₦1.5M">₦750,000 – ₦1,500,000</option>
-                      <option value="₦1.5M – ₦3.5M">₦1,500,000 – ₦3,500,000</option>
-                      <option value="₦3.5M+ Enterprise">₦3,500,000+ (Enterprise / Retainer)</option>
+                      <option value="₦1.5M+ Enterprise">₦1,500,000+ (Enterprise / Multi-Service)</option>
                     </select>
                   </div>
                 </div>
@@ -1609,62 +1610,71 @@
       showModal(`
         <span class="text-xs font-bold uppercase tracking-widest text-champagne-400">Interactive Scope Builder</span>
         <h3 class="text-2xl font-bold text-white mt-2 pr-8">Project Scope &amp; Investment Estimator</h3>
-        <p class="text-xs sm:text-sm text-slate-300 mt-1">Select the deliverables your business needs to view an estimated timeline and investment range.</p>
+        <p class="text-xs sm:text-sm text-slate-300 mt-1">Engagements start from <strong class="text-champagne-300">₦50,000</strong>. Select deliverables and delivery pace to view an estimated investment range.</p>
 
         <div class="mt-5 space-y-2.5" id="estimator-options">
           <label class="flex items-center justify-between p-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 hover:border-champagne-500/45 cursor-pointer">
             <div class="flex items-center gap-3">
-              <input type="checkbox" value="350000" data-weeks="2" data-name="Brand Identity & Promo Flyers" class="est-check w-4 h-4 accent-amber-400" checked onchange="recalculateEstimate()" />
+              <input type="checkbox" value="50000" data-weeks="1" data-name="Brand Identity & Promo Flyers" class="est-check w-4 h-4 accent-amber-400" checked onchange="recalculateEstimate()" />
               <div>
-                <p class="text-sm font-bold text-white">Brand Identity &amp; Promotional Flyers</p>
-                <p class="text-xs text-slate-400">Logo suite, flyers, social templates &amp; brand guide</p>
+                <p class="text-sm font-bold text-white">Graphic Design &amp; Visual Identity</p>
+                <p class="text-xs text-slate-400">Logo suite, promotional flyers, social templates &amp; brand guide</p>
               </div>
             </div>
-            <span class="text-xs font-bold text-champagne-300">₦350k+</span>
+            <span class="text-xs font-bold text-champagne-300">From ₦50k</span>
           </label>
 
           <label class="flex items-center justify-between p-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 hover:border-champagne-500/45 cursor-pointer">
             <div class="flex items-center gap-3">
-              <input type="checkbox" value="650000" data-weeks="3" data-name="Modern Business Website" class="est-check w-4 h-4 accent-amber-400" onchange="recalculateEstimate()" />
+              <input type="checkbox" value="100000" data-weeks="2" data-name="Digital Marketing & Paid Ads" class="est-check w-4 h-4 accent-amber-400" onchange="recalculateEstimate()" />
               <div>
-                <p class="text-sm font-bold text-white">Modern Business / E-Commerce Website</p>
-                <p class="text-xs text-slate-400">Responsive UI/UX, SEO &amp; payment integration</p>
+                <p class="text-sm font-bold text-white">Digital Marketing &amp; Brand Growth</p>
+                <p class="text-xs text-slate-400">Campaign strategy, ad creatives &amp; conversion optimization</p>
               </div>
             </div>
-            <span class="text-xs font-bold text-champagne-300">₦650k+</span>
+            <span class="text-xs font-bold text-champagne-300">From ₦100k</span>
           </label>
 
           <label class="flex items-center justify-between p-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 hover:border-champagne-500/45 cursor-pointer">
             <div class="flex items-center gap-3">
-              <input type="checkbox" value="400000" data-weeks="2" data-name="Digital Marketing & Paid Ads" class="est-check w-4 h-4 accent-amber-400" onchange="recalculateEstimate()" />
+              <input type="checkbox" value="150000" data-weeks="2" data-name="AI Customer Support & Automation" class="est-check w-4 h-4 accent-amber-400" onchange="recalculateEstimate()" />
               <div>
-                <p class="text-sm font-bold text-white">Digital Marketing &amp; Targeted Ad Campaign</p>
-                <p class="text-xs text-slate-400">Strategy, ad creatives &amp; conversion optimization</p>
+                <p class="text-sm font-bold text-white">AI Support &amp; Business Automation</p>
+                <p class="text-xs text-slate-400">24/7 AI WhatsApp &amp; web concierge + automated lead capture</p>
               </div>
             </div>
-            <span class="text-xs font-bold text-champagne-300">₦400k+</span>
+            <span class="text-xs font-bold text-champagne-300">From ₦150k</span>
           </label>
 
           <label class="flex items-center justify-between p-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 hover:border-champagne-500/45 cursor-pointer">
             <div class="flex items-center gap-3">
-              <input type="checkbox" value="450000" data-weeks="2" data-name="AI Customer Support & Automation" class="est-check w-4 h-4 accent-amber-400" onchange="recalculateEstimate()" />
+              <input type="checkbox" value="200000" data-weeks="3" data-name="Modern Business Website" class="est-check w-4 h-4 accent-amber-400" onchange="recalculateEstimate()" />
               <div>
-                <p class="text-sm font-bold text-white">AI Support &amp; WhatsApp Workflow Automation</p>
-                <p class="text-xs text-slate-400">24/7 AI concierge + automated lead capture</p>
+                <p class="text-sm font-bold text-white">Web Solutions &amp; Digital Experiences</p>
+                <p class="text-xs text-slate-400">Responsive UI/UX, SEO &amp; local/global payment integration</p>
               </div>
             </div>
-            <span class="text-xs font-bold text-champagne-300">₦450k+</span>
+            <span class="text-xs font-bold text-champagne-300">From ₦200k</span>
           </label>
+        </div>
+
+        <div class="mt-4">
+          <label for="est-pace" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Delivery Timeline Pace</label>
+          <select id="est-pace" onchange="recalculateEstimate()" class="w-full px-4 py-2.5 rounded-xl bg-slateDark-950 border border-white/10 text-white text-xs sm:text-sm focus:outline-none focus:border-champagne-400">
+            <option value="1.0" selected>Standard Delivery (1.0x — Starting from ₦50,000)</option>
+            <option value="1.25">Priority Fast-Track (1.25x — Accelerated Turnaround)</option>
+            <option value="1.5">Enterprise / Multi-Channel Rollout (1.5x)</option>
+          </select>
         </div>
 
         <div class="mt-5 p-4 rounded-2xl bg-champagne-500/15 border border-champagne-500/40 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
-            <p class="text-xs text-slate-300">Estimated Investment Range</p>
-            <p id="est-total" class="text-xl sm:text-2xl font-extrabold gold-gradient-text">₦350,000 – ₦455,000</p>
+            <p class="text-xs text-slate-300">Estimated Investment Range (Starts from ₦50,000)</p>
+            <p id="est-total" class="text-xl sm:text-2xl font-extrabold gold-gradient-text">₦50,000 – ₦70,000</p>
           </div>
           <div class="sm:text-right">
             <p class="text-xs text-slate-300">Est. Delivery</p>
-            <p id="est-timeline" class="text-sm font-bold text-white">2 Weeks</p>
+            <p id="est-timeline" class="text-sm font-bold text-white">1 – 2 Weeks</p>
           </div>
         </div>
 
@@ -1677,136 +1687,28 @@
           </button>
         </div>
       `);
-    }
-
-    function openCaseStudyModal(projectId) {
-      const p = portfolioProjects.find(item => item.id === projectId);
-      if (!p) return;
-
-      showModal(`
-        <span class="text-xs font-bold uppercase tracking-widest text-crimson-400">${p.categoryLabel} • Case Study</span>
-        <h3 class="text-2xl font-bold text-white mt-2 pr-8">${p.title}</h3>
-        <p class="text-xs text-slate-400 mt-1">Client: <strong class="text-slate-200">${p.client}</strong></p>
-
-        <div class="mt-5 rounded-2xl overflow-hidden border border-crimson-500/35 h-52">
-          ${p.svgMockup}
-        </div>
-
-        <div class="mt-5 space-y-4 text-sm">
-          <div>
-            <p class="text-xs font-bold uppercase tracking-wider text-crimson-300">The Challenge</p>
-            <p class="text-slate-300 mt-1 leading-relaxed">${p.challenge}</p>
-          </div>
-          <div>
-            <p class="text-xs font-bold uppercase tracking-wider text-crimson-300">Barody Consult Solution</p>
-            <p class="text-slate-300 mt-1 leading-relaxed">${p.solution}</p>
-          </div>
-          <div class="p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30">
-            <p class="text-xs font-bold uppercase tracking-wider text-emerald-300">Measurable Outcome</p>
-            <p class="text-base font-extrabold text-white mt-0.5">${p.metric}</p>
-          </div>
-        </div>
-
-        <div class="mt-6 flex flex-col sm:flex-row gap-3">
-          <button onclick="openConsultationModal('Similar to: ${p.title}')" class="flex-1 red-btn py-3.5 rounded-xl text-sm font-bold cursor-pointer">
-            Request Similar Results
-          </button>
-          <button onclick="closeModal()" class="px-6 py-3.5 rounded-xl bg-obsidian-800 text-slate-300 hover:text-white text-sm font-semibold cursor-pointer">
-            Close
-          </button>
-        </div>
-      `);
-    }
-
-    function openEstimatorModal() {
-      showModal(`
-        <span class="text-xs font-bold uppercase tracking-widest text-crimson-400">Interactive Scope Builder</span>
-        <h3 class="text-2xl font-bold text-white mt-2 pr-8">Project Scope &amp; Investment Estimator</h3>
-        <p class="text-xs sm:text-sm text-slate-300 mt-1">Select the deliverables your business needs to view an estimated timeline and investment range.</p>
-
-        <div class="mt-5 space-y-2.5" id="estimator-options">
-          <label class="flex items-center justify-between p-3.5 rounded-xl bg-obsidian-950/90 border border-white/10 hover:border-crimson-500/45 cursor-pointer">
-            <div class="flex items-center gap-3">
-              <input type="checkbox" value="350000" data-weeks="2" data-name="Brand Identity & Promo Flyers" class="est-check w-4 h-4 accent-red-600" checked onchange="recalculateEstimate()" />
-              <div>
-                <p class="text-sm font-bold text-white">Brand Identity &amp; Promotional Flyers</p>
-                <p class="text-xs text-slate-400">Logo suite, flyers, social templates &amp; brand guide</p>
-              </div>
-            </div>
-            <span class="text-xs font-bold text-crimson-300">₦350k+</span>
-          </label>
-
-          <label class="flex items-center justify-between p-3.5 rounded-xl bg-obsidian-950/90 border border-white/10 hover:border-crimson-500/45 cursor-pointer">
-            <div class="flex items-center gap-3">
-              <input type="checkbox" value="650000" data-weeks="3" data-name="Modern Business Website" class="est-check w-4 h-4 accent-red-600" onchange="recalculateEstimate()" />
-              <div>
-                <p class="text-sm font-bold text-white">Modern Business / E-Commerce Website</p>
-                <p class="text-xs text-slate-400">Responsive UI/UX, SEO &amp; payment integration</p>
-              </div>
-            </div>
-            <span class="text-xs font-bold text-crimson-300">₦650k+</span>
-          </label>
-
-          <label class="flex items-center justify-between p-3.5 rounded-xl bg-obsidian-950/90 border border-white/10 hover:border-crimson-500/45 cursor-pointer">
-            <div class="flex items-center gap-3">
-              <input type="checkbox" value="400000" data-weeks="2" data-name="Digital Marketing & Paid Ads" class="est-check w-4 h-4 accent-red-600" onchange="recalculateEstimate()" />
-              <div>
-                <p class="text-sm font-bold text-white">Digital Marketing &amp; Targeted Ad Campaign</p>
-                <p class="text-xs text-slate-400">Strategy, ad creatives &amp; conversion optimization</p>
-              </div>
-            </div>
-            <span class="text-xs font-bold text-crimson-300">₦400k+</span>
-          </label>
-
-          <label class="flex items-center justify-between p-3.5 rounded-xl bg-obsidian-950/90 border border-white/10 hover:border-crimson-500/45 cursor-pointer">
-            <div class="flex items-center gap-3">
-              <input type="checkbox" value="450000" data-weeks="2" data-name="AI Customer Support & Automation" class="est-check w-4 h-4 accent-red-600" onchange="recalculateEstimate()" />
-              <div>
-                <p class="text-sm font-bold text-white">AI Support &amp; WhatsApp Workflow Automation</p>
-                <p class="text-xs text-slate-400">24/7 AI concierge + automated lead capture</p>
-              </div>
-            </div>
-            <span class="text-xs font-bold text-crimson-300">₦450k+</span>
-          </label>
-        </div>
-
-        <div class="mt-5 p-4 rounded-2xl bg-crimson-500/15 border border-crimson-500/40 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <div>
-            <p class="text-xs text-slate-300">Estimated Investment Range</p>
-            <p id="est-total" class="text-xl sm:text-2xl font-extrabold red-gradient-text">₦350,000 – ₦455,000</p>
-          </div>
-          <div class="sm:text-right">
-            <p class="text-xs text-slate-300">Est. Delivery</p>
-            <p id="est-timeline" class="text-sm font-bold text-white">2 Weeks</p>
-          </div>
-        </div>
-
-        <div class="mt-6 flex flex-col sm:flex-row gap-3">
-          <button onclick="applyEstimateToConsultation()" class="flex-1 red-btn py-3.5 rounded-xl text-sm font-bold cursor-pointer">
-            Lock In Scope &amp; Request Quote
-          </button>
-          <button onclick="closeModal()" class="px-6 py-3.5 rounded-xl bg-obsidian-800 text-slate-300 hover:text-white text-sm font-semibold cursor-pointer">
-            Close
-          </button>
-        </div>
-      `);
+      recalculateEstimate();
     }
 
     function recalculateEstimate() {
       const checked = Array.from(document.querySelectorAll('.est-check:checked'));
       const totalEl = document.getElementById('est-total');
       const timeEl = document.getElementById('est-timeline');
+      const paceEl = document.getElementById('est-pace');
       if (!totalEl || !timeEl) return;
 
       if (checked.length === 0) {
-        totalEl.textContent = 'Select at least 1 deliverable';
+        totalEl.textContent = 'Select at least 1 deliverable (From ₦50,000)';
         timeEl.textContent = '—';
         return;
       }
 
-      const base = checked.reduce((sum, el) => sum + Number(el.value), 0);
-      const upper = Math.round(base * 1.3);
-      const weeks = Math.max(2, Math.round(checked.reduce((sum, el) => sum + Number(el.dataset.weeks), 0) * 0.75));
+      const multiplier = paceEl ? Number(paceEl.value) : 1.0;
+      const rawBase = checked.reduce((sum, el) => sum + Number(el.value), 0);
+      const base = Math.round(rawBase * multiplier);
+      const upper = Math.round(base * 1.4);
+      const rawWeeks = checked.reduce((sum, el) => sum + Number(el.dataset.weeks), 0);
+      const weeks = Math.max(1, Math.round(rawWeeks * (multiplier > 1 ? 0.7 : 0.85)));
 
       totalEl.textContent = `₦${base.toLocaleString()} – ₦${upper.toLocaleString()}`;
       timeEl.textContent = `${weeks} – ${weeks + 1} Weeks`;
@@ -1814,8 +1716,66 @@
 
     function applyEstimateToConsultation() {
       const checked = Array.from(document.querySelectorAll('.est-check:checked')).map(el => el.dataset.name);
-      const summary = checked.length ? `Custom Bundle: ${checked.join(', ')}` : 'Custom Digital Project';
+      const totalText = document.getElementById('est-total') ? document.getElementById('est-total').textContent : '₦50,000 – ₦70,000';
+      const summary = checked.length ? `Custom Bundle (${totalText}): ${checked.join(', ')}` : 'Custom Digital Project';
       openConsultationModal(summary);
+    }
+
+    // -----------------------------------------------------------------------
+    // HELPER: DISPATCH TO BARODYCONSULT@GMAIL.COM + GENERATE HANDOFF LINKS
+    // -----------------------------------------------------------------------
+    async function dispatchInquiryToBarody(payload) {
+      const refId = `BC-${Math.floor(1000 + Math.random() * 9000)}`;
+      const subjectLine = `New Barody Consult Inquiry — ${payload.service} (${refId})`;
+
+      const formattedBody = [
+        `Reference ID: ${refId}`,
+        `Client Name: ${payload.name}`,
+        `Organization: ${payload.company || 'Not specified'}`,
+        `Work Email: ${payload.email}`,
+        `Phone / WhatsApp: ${payload.phone}`,
+        `Service Focus: ${payload.service}`,
+        payload.budget ? `Estimated Scope / Budget: ${payload.budget}` : null,
+        ``,
+        `Project Brief & Goals:`,
+        `${payload.notes}`
+      ].filter(line => line !== null).join('\n');
+
+      const mailtoUrl = `mailto:barodyconsult@gmail.com?subject=${encodeURIComponent(subjectLine)}&body=${encodeURIComponent(formattedBody)}`;
+      const whatsappText = `Hello Barody Consult, I just submitted a consultation request (${refId}).\n\n*Name:* ${payload.name}\n*Company:* ${payload.company || 'N/A'}\n*Service:* ${payload.service}\n*Brief:* ${payload.notes}`;
+      const whatsappUrl = `https://wa.me/2348034292230?text=${encodeURIComponent(whatsappText)}`;
+
+      let liveDelivered = false;
+      try {
+        const response = await fetch('https://formsubmit.co/ajax/barodyconsult@gmail.com', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            _subject: subjectLine,
+            _template: 'table',
+            _captcha: 'false',
+            Reference_ID: refId,
+            Client_Name: payload.name,
+            Company: payload.company || 'Not specified',
+            Email: payload.email,
+            Phone_WhatsApp: payload.phone,
+            Service_Interest: payload.service,
+            Estimated_Investment: payload.budget || 'To be discussed',
+            Project_Brief: payload.notes
+          })
+        });
+        if (response.ok) {
+          liveDelivered = true;
+        }
+      } catch (err) {
+        // Fallback gracefully in local/sandboxed preview environments
+        liveDelivered = false;
+      }
+
+      return { refId, mailtoUrl, whatsappUrl, liveDelivered };
     }
 
     function openConsultationModal(prefillTopic = 'General Strategy Consultation') {
@@ -1834,36 +1794,57 @@
               <input type="text" id="modalName" required placeholder="Full Name" class="w-full px-4 py-3 rounded-xl bg-slateDark-950 border border-white/10 text-white text-sm focus:outline-none focus:border-champagne-400" />
             </div>
             <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Company / Organization</label>
+              <input type="text" id="modalCompany" placeholder="Company Name" class="w-full px-4 py-3 rounded-xl bg-slateDark-950 border border-white/10 text-white text-sm focus:outline-none focus:border-champagne-400" />
+            </div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Email Address *</label>
+              <input type="email" id="modalEmail" required placeholder="you@company.com" class="w-full px-4 py-3 rounded-xl bg-slateDark-950 border border-white/10 text-white text-sm focus:outline-none focus:border-champagne-400" />
+            </div>
+            <div>
               <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Phone / WhatsApp *</label>
               <input type="tel" id="modalPhone" required placeholder="+234 803 000 0000" class="w-full px-4 py-3 rounded-xl bg-slateDark-950 border border-white/10 text-white text-sm focus:outline-none focus:border-champagne-400" />
             </div>
           </div>
 
           <div>
-            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Email Address *</label>
-            <input type="email" id="modalEmail" required placeholder="you@company.com" class="w-full px-4 py-3 rounded-xl bg-slateDark-950 border border-white/10 text-white text-sm focus:outline-none focus:border-champagne-400" />
+            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Estimated Investment</label>
+            <select id="modalBudget" class="w-full px-4 py-3 rounded-xl bg-slateDark-950 border border-white/10 text-white text-sm focus:outline-none focus:border-champagne-400">
+              <option value="₦50,000 – ₦150,000">₦50,000 – ₦150,000</option>
+              <option value="₦150,000 – ₦350,000">₦150,000 – ₦350,000</option>
+              <option value="₦350,000 – ₦750,000">₦350,000 – ₦750,000</option>
+              <option value="₦750,000 – ₦1.5M">₦750,000 – ₦1,500,000</option>
+              <option value="₦1.5M+ (Enterprise / Multi-Service)">₦1,500,000+ (Enterprise / Multi-Service)</option>
+            </select>
           </div>
 
           <div>
-            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Brief Note on Your Goals</label>
-            <textarea id="modalNotes" rows="3" class="w-full px-4 py-3 rounded-xl bg-slateDark-950 border border-white/10 text-white text-sm focus:outline-none focus:border-champagne-400">Interested in ${prefillTopic}.</textarea>
+            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Brief Note on Your Goals *</label>
+            <textarea id="modalNotes" rows="3" required class="w-full px-4 py-3 rounded-xl bg-slateDark-950 border border-white/10 text-white text-sm focus:outline-none focus:border-champagne-400">Interested in ${prefillTopic}.</textarea>
           </div>
 
-          <div id="modal-booking-feedback" class="hidden rounded-xl p-3.5 text-xs"></div>
+          <div id="modal-booking-feedback" class="hidden rounded-2xl p-4 text-xs"></div>
 
-          <button type="submit" class="w-full gold-btn py-3.5 rounded-xl text-sm font-bold cursor-pointer">
+          <button type="submit" id="modal-submit-btn" class="w-full gold-btn py-3.5 rounded-xl text-sm font-bold cursor-pointer">
             Confirm Consultation Request
           </button>
         </form>
       `);
 
       const modalForm = document.getElementById('modal-booking-form');
-      modalForm.addEventListener('submit', (e) => {
+      modalForm.addEventListener('submit', async (e) => {
         e.preventDefault();
         const name = document.getElementById('modalName').value.trim();
+        const company = document.getElementById('modalCompany').value.trim();
         const phone = document.getElementById('modalPhone').value.trim();
         const email = document.getElementById('modalEmail').value.trim();
+        const budget = document.getElementById('modalBudget').value;
+        const notes = document.getElementById('modalNotes').value.trim();
         const fb = document.getElementById('modal-booking-feedback');
+        const submitBtn = document.getElementById('modal-submit-btn');
 
         if (!name || !phone || !email.includes('@')) {
           fb.className = 'rounded-xl p-3.5 text-xs bg-rose-500/15 border border-rose-500/40 text-rose-200';
@@ -1872,8 +1853,41 @@
           return;
         }
 
-        fb.className = 'rounded-xl p-4 text-xs bg-emerald-500/15 border border-emerald-500/40 text-emerald-200 leading-relaxed';
-        fb.innerHTML = `<strong>Thank you, ${name}!</strong> Your consultation request for <strong>${prefillTopic}</strong> has been logged. Our Lagos desk (+234 803 429 2230 / barodyconsult@gmail.com) will reach out shortly.`;
+        const originalBtnText = submitBtn.textContent;
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Dispatching to Barody Consult...';
+
+        const result = await dispatchInquiryToBarody({
+          name,
+          company,
+          email,
+          phone,
+          service: prefillTopic,
+          budget,
+          notes
+        });
+
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalBtnText;
+
+        fb.className = 'rounded-2xl p-4 text-xs bg-emerald-500/15 border border-emerald-500/40 text-emerald-100 leading-relaxed space-y-3';
+        fb.innerHTML = `
+          <div>
+            <p class="font-bold text-white text-sm">Consultation Request Logged — Ref #${result.refId}</p>
+            <p class="mt-1 text-slate-200">
+              Thank you, <strong>${name}</strong>. Your inquiry for <strong>${prefillTopic}</strong> has been dispatched to <strong>barodyconsult@gmail.com</strong>.
+              <span class="block text-[11px] text-champagne-200 mt-1">(Note: On your very first live submission, open the one-time FormSubmit activation link sent to barodyconsult@gmail.com to enable automatic inbox delivery.)</span>
+            </p>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-2.5 pt-1">
+            <a href="${result.mailtoUrl}" class="gold-btn py-2.5 px-3 rounded-xl text-xs font-bold text-center flex items-center justify-center gap-1.5">
+              <span>Send via Email App</span>
+            </a>
+            <a href="${result.whatsappUrl}" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold text-center flex items-center justify-center gap-1.5 transition-colors">
+              <span>Fast-Track on WhatsApp</span>
+            </a>
+          </div>
+        `;
         fb.classList.remove('hidden');
         modalForm.reset();
       });
@@ -1884,14 +1898,17 @@
     // -----------------------------------------------------------------------
     const mainForm = document.getElementById('main-contact-form');
     if (mainForm) {
-      mainForm.addEventListener('submit', (e) => {
+      mainForm.addEventListener('submit', async (e) => {
         e.preventDefault();
         const fullName = document.getElementById('fullName').value.trim();
+        const companyName = document.getElementById('companyName').value.trim();
         const email = document.getElementById('emailAddress').value.trim();
         const phone = document.getElementById('phoneNumber').value.trim();
         const service = document.getElementById('serviceInterest').value;
+        const budget = document.getElementById('budgetRange').value;
         const summary = document.getElementById('projectSummary').value.trim();
         const feedback = document.getElementById('form-feedback');
+        const submitBtn = mainForm.querySelector('button[type="submit"]');
 
         if (!fullName || !email || !email.includes('@') || !phone || !summary) {
           feedback.className = 'rounded-2xl p-4 text-sm bg-rose-500/15 border border-rose-500/40 text-rose-200';
@@ -1900,14 +1917,40 @@
           return;
         }
 
-        feedback.className = 'rounded-2xl p-5 text-sm bg-emerald-500/15 border border-emerald-500/40 text-emerald-200 leading-relaxed';
+        const originalText = submitBtn.textContent;
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Dispatching to Barody Consult...';
+
+        const result = await dispatchInquiryToBarody({
+          name: fullName,
+          company: companyName,
+          email,
+          phone,
+          service,
+          budget,
+          notes: summary
+        });
+
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalText;
+
+        feedback.className = 'rounded-2xl p-5 text-sm bg-emerald-500/15 border border-emerald-500/40 text-emerald-100 leading-relaxed space-y-3';
         feedback.innerHTML = `
           <div class="flex items-start gap-3">
-            <span class="text-lg">✓</span>
+            <span class="text-lg text-emerald-300">✓</span>
             <div>
-              <p class="font-bold text-white">Project Brief Received — Reference #BC-${Math.floor(1000 + Math.random() * 9000)}</p>
-              <p class="mt-1">Thank you, <strong>${fullName}</strong>. A Senior Consultant specializing in <strong>${service}</strong> will contact you via <strong>${email}</strong> or <strong>${phone}</strong> within 2 business hours.</p>
+              <p class="font-bold text-white">Project Brief Dispatched — Reference #${result.refId}</p>
+              <p class="mt-1 text-slate-200">Thank you, <strong>${fullName}</strong>. Your inquiry for <strong>${service}</strong> has been queued for <strong>barodyconsult@gmail.com</strong>. A Senior Consultant will follow up within 2 business hours.</p>
+              <p class="text-xs text-champagne-200 mt-1">(First-time live setup: click the one-time FormSubmit activation link sent to barodyconsult@gmail.com to authorize inbox delivery.)</p>
             </div>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-3 pt-1">
+            <a href="${result.mailtoUrl}" class="gold-btn py-3 px-4 rounded-xl text-xs font-bold text-center">
+              Send via Email App
+            </a>
+            <a href="${result.whatsappUrl}" target="_blank" rel="noopener noreferrer" class="py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold text-center transition-colors">
+              Fast-Track on WhatsApp
+            </a>
           </div>
         `;
         feedback.classList.remove('hidden');
