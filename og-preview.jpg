@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="55%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="50%" stop-color="#D4AF37" />
+      <stop offset="100%" stop-color="#B48327" />
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0.15" cy="0.2" r="0.5">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="1200" height="630" fill="url(#bgGrad)" />
+  <rect width="1200" height="630" fill="url(#glowLeft)" />
+
+  <!-- Executive Border Frame -->
+  <rect x="28" y="28" width="1144" height="574" rx="28" fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-opacity="0.55" />
+
+  <!-- Top Brand Pill -->
+  <rect x="76" y="74" width="290" height="56" rx="16" fill="#FFFFFF" />
+  <rect x="96" y="83" width="11" height="36" rx="5.5" fill="#E10600" />
+  <circle cx="114" cy="107" r="12" fill="#E10600" />
+  <circle cx="114" cy="107" r="7.5" fill="none" stroke="#FFFFFF" stroke-width="1.6" />
+  <ellipse cx="114" cy="107" rx="3.5" ry="7.5" fill="none" stroke="#FFFFFF" stroke-width="1.4" />
+  <line x1="106.5" y1="107" x2="121.5" y2="107" stroke="#FFFFFF" stroke-width="1.4" />
+  <text x="138" y="109" fill="#0B1120" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="22" letter-spacing="-0.5">barody</text>
+  <text x="224" y="108" fill="#B48327" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="13" letter-spacing="3.5">CONSULT</text>
+
+  <!-- Location Badge -->
+  <rect x="860" y="78" width="260" height="48" rx="24" fill="#1E293B" stroke="#D4AF37" stroke-opacity="0.45" />
+  <circle cx="890" cy="102" r="5" fill="#FDE68A" />
+  <text x="908" y="107" fill="#FDE68A" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="700" font-size="15" letter-spacing="1">LAGOS • NIGERIA</text>
+
+  <!-- Main Headline -->
+  <text x="76" y="220" fill="#FFFFFF" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="54">Elevating Brands Through</text>
+  <text x="76" y="292" fill="url(#goldGrad)" font-family="Georgia, Playfair Display, serif" font-style="italic" font-weight="700" font-size="56">Strategic Design, Digital Growth</text>
+  <text x="76" y="362" fill="#FFFFFF" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="54">&amp; Intelligent AI</text>
+
+  <!-- Subtitle -->
+  <text x="76" y="424" fill="#CBD5E1" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="400" font-size="22">
+    Digital Marketing • Brand Identity • Web Platforms • AI Business Automation
+  </text>
+
+  <!-- Bottom Pillar Cards -->
+  <rect x="76" y="476" width="245" height="72" rx="16" fill="#111827" stroke="#D4AF37" stroke-opacity="0.35" />
+  <text x="100" y="508" fill="#FDE68A" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="15">01 • DIGITAL GROWTH</text>
+  <text x="100" y="531" fill="#94A3B8" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13">ROI-Driven Ad Funnels</text>
+
+  <rect x="342" y="476" width="245" height="72" rx="16" fill="#111827" stroke="#D4AF37" stroke-opacity="0.35" />
+  <text x="366" y="508" fill="#FDE68A" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="15">02 • VISUAL IDENTITY</text>
+  <text x="366" y="531" fill="#94A3B8" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13">Brand Systems &amp; Flyers</text>
+
+  <rect x="608" y="476" width="245" height="72" rx="16" fill="#111827" stroke="#D4AF37" stroke-opacity="0.35" />
+  <text x="632" y="508" fill="#FDE68A" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="15">03 • WEB SOLUTIONS</text>
+  <text x="632" y="531" fill="#94A3B8" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13">High-Converting Platforms</text>
+
+  <rect x="874" y="476" width="246" height="72" rx="16" fill="#111827" stroke="#D4AF37" stroke-opacity="0.35" />
+  <text x="898" y="508" fill="#FDE68A" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="15">04 • AI AUTOMATION</text>
+  <text x="898" y="531" fill="#94A3B8" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="13">24/7 Smart Concierges</text>
+</svg>
