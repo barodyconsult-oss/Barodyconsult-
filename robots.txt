@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://barody.com.ng/sitemap.xml
