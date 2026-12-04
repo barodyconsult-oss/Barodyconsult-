@@ -1,4 +1,10 @@
-<title>Barody Consult | Digital Marketing, Brand Design, Web & AI Solutions in Lagos</title>
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <!-- Essential Viewport & Charset for Mobile & Desktop Responsiveness -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barody Consult | Digital Marketing, Brand Design, Web &amp; AI Solutions in Lagos</title>
   <meta name="description" content="Barody Consult is a premier digital marketing, brand identity, web development, and AI business automation agency in Lagos, Nigeria." />
   <meta name="keywords" content="Digital Marketing Agency Lagos, Brand Identity Design Lagos, Web Design Company Lagos, AI Business Automation Nigeria, Barody Consult" />
   <meta name="robots" content="index, follow" />
@@ -14,7 +20,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Barody Consult" />
   <meta property="og:url" content="https://barody.com.ng/" />
-  <meta property="og:title" content="Barody Consult | Digital Marketing, Brand Design, Web & AI Solutions in Lagos" />
+  <meta property="og:title" content="Barody Consult | Digital Marketing, Brand Design, Web &amp; AI Solutions in Lagos" />
   <meta property="og:description" content="Strategic digital marketing, executive brand identity, high-converting web platforms, and AI business automation in Lagos, Nigeria." />
   <meta property="og:image" content="https://barody.com.ng/og-preview.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -23,7 +29,7 @@
   <!-- Twitter / X Large Preview Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://barody.com.ng/" />
-  <meta name="twitter:title" content="Barody Consult | Digital Marketing, Brand Design, Web & AI Solutions in Lagos" />
+  <meta name="twitter:title" content="Barody Consult | Digital Marketing, Brand Design, Web &amp; AI Solutions in Lagos" />
   <meta name="twitter:description" content="Strategic digital marketing, executive brand identity, high-converting web platforms, and AI business automation in Lagos, Nigeria." />
   <meta name="twitter:image" content="https://barody.com.ng/og-preview.jpg" />
 
@@ -200,11 +206,11 @@
       background-size: 28px 28px;
     }
 
-    /* Scroll Reveal Animations */
+    /* Scroll Reveal Animations: gentle offset & immediate mobile visibility */
     .reveal {
       opacity: 0;
-      transform: translateY(24px);
-      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+      transform: translateY(14px);
+      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
     }
     .reveal.visible {
       opacity: 1;
@@ -214,26 +220,26 @@
 </head>
 <body class="bg-slateDark-900 text-slate-100 font-sans antialiased selection:bg-champagne-500 selection:text-slateDark-950 overflow-x-hidden">
 
-  <!-- Ambient Background Glows -->
+  <!-- Ambient Background Glows (Contained inside overflow-x-hidden wrapper) -->
   <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
-    <div class="absolute -top-40 -left-40 w-[520px] h-[520px] rounded-full bg-champagne-500/12 blur-[130px]"></div>
-    <div class="absolute top-1/3 -right-40 w-[480px] h-[480px] rounded-full bg-amber-500/10 blur-[130px]"></div>
-    <div class="absolute bottom-0 left-1/4 w-[600px] h-[400px] rounded-full bg-slate-800/40 blur-[140px]"></div>
+    <div class="absolute -top-40 -left-40 w-[360px] sm:w-[520px] h-[360px] sm:h-[520px] rounded-full bg-champagne-500/12 blur-[120px]"></div>
+    <div class="absolute top-1/3 -right-40 w-[340px] sm:w-[480px] h-[340px] sm:h-[480px] rounded-full bg-amber-500/10 blur-[120px]"></div>
+    <div class="absolute bottom-0 left-1/4 w-[380px] sm:w-[600px] h-[300px] sm:h-[400px] rounded-full bg-slate-800/40 blur-[130px]"></div>
   </div>
 
   <!-- ===================================================================== -->
   <!-- 1. STICKY GLASSMORPHIC NAVIGATION BAR                                 -->
   <!-- ===================================================================== -->
-  <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 border-b border-white/5 bg-slateDark-900/85 backdrop-blur-xl">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-20">
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 border-b border-white/5 bg-slateDark-900/90 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-3.5 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20 gap-2">
         <!-- Brand Logo Integration (Crisp White Badge + Uploaded Barody Logo + Consult Tag) -->
-        <a href="#" class="flex items-center gap-3 group focus:outline-none">
-          <div class="flex items-center gap-2.5 px-3 py-1.5 rounded-2xl bg-white shadow-gold-sm border border-champagne-500/35 group-hover:border-champagne-300 transition-all">
+        <a href="#" class="flex items-center gap-2 sm:gap-3 group focus:outline-none min-w-0">
+          <div class="flex items-center gap-2 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-xl sm:rounded-2xl bg-white shadow-gold-sm border border-champagne-500/35 group-hover:border-champagne-300 transition-all shrink-0">
             <img
               src="a_clean_graphic_logo_image_on_a_transparent_backgr.png"
               alt="Barody Consult Logo"
-              class="h-10 sm:h-11 w-auto object-contain"
+              class="h-8 sm:h-10 lg:h-11 w-auto max-w-[110px] sm:max-w-[140px] object-contain"
               onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
             />
             <!-- Fallback Vector Emblem if Image Fails -->
@@ -242,14 +248,14 @@
               <span class="font-extrabold text-slateDark-950 tracking-tight text-base">barody</span>
             </div>
           </div>
-          <div class="flex flex-col">
-            <span class="text-[11px] font-extrabold tracking-[0.28em] text-champagne-300 uppercase">CONSULT</span>
-            <span class="text-[10px] text-slate-400 hidden sm:inline">Lagos • Nigeria</span>
+          <div class="flex flex-col min-w-0">
+            <span class="text-[10px] sm:text-[11px] font-extrabold tracking-[0.22em] sm:tracking-[0.28em] text-champagne-300 uppercase truncate">CONSULT</span>
+            <span class="text-[10px] text-slate-400 hidden sm:inline truncate">Lagos • Nigeria</span>
           </div>
         </a>
 
         <!-- Desktop Navigation Links -->
-        <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+        <nav class="hidden md:flex items-center gap-7 lg:gap-8 text-sm font-medium text-slate-300">
           <a href="#services" class="hover:text-champagne-300 transition-colors py-2">Services</a>
           <a href="#portfolio" class="hover:text-champagne-300 transition-colors py-2">Portfolio</a>
           <a href="#ai-edge" class="hover:text-champagne-300 transition-colors py-2 flex items-center gap-1.5">
@@ -260,19 +266,19 @@
           <a href="#contact" class="hover:text-champagne-300 transition-colors py-2">Contact</a>
         </nav>
 
-        <!-- Action Buttons -->
-        <div class="hidden md:flex items-center gap-3">
-          <button onclick="openConsultationModal('General Strategy Consultation')" class="gold-btn px-5 py-2.5 rounded-xl text-sm font-bold tracking-wide shadow-gold-sm cursor-pointer">
+        <!-- Desktop Action Button -->
+        <div class="hidden md:flex items-center gap-3 shrink-0">
+          <button type="button" onclick="openConsultationModal('General Strategy Consultation')" class="gold-btn px-5 py-2.5 rounded-xl text-sm font-bold tracking-wide shadow-gold-sm cursor-pointer">
             Book a Consultation
           </button>
         </div>
 
         <!-- Mobile Menu Button -->
-        <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-xl bg-slateDark-800/80 border border-white/10 text-slate-200 hover:text-champagne-300 focus:outline-none">
-          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" aria-expanded="false" class="md:hidden p-2.5 rounded-xl bg-slateDark-800/90 border border-white/10 text-slate-200 hover:text-champagne-300 focus:outline-none shrink-0">
+          <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
-          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
           </svg>
         </button>
@@ -280,14 +286,14 @@
     </div>
 
     <!-- Mobile Dropdown Drawer -->
-    <div id="mobile-menu" class="hidden md:hidden bg-slateDark-950/95 backdrop-blur-2xl border-b border-champagne-500/25 px-4 pt-3 pb-6 space-y-2">
+    <div id="mobile-menu" class="hidden md:hidden bg-slateDark-950/95 backdrop-blur-2xl border-b border-champagne-500/25 px-4 pt-2 pb-6 space-y-1.5 max-h-[85vh] overflow-y-auto">
       <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slateDark-800 hover:text-champagne-300">Services</a>
       <a href="#portfolio" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slateDark-800 hover:text-champagne-300">Portfolio</a>
       <a href="#ai-edge" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slateDark-800 hover:text-champagne-300">AI Edge Explorer</a>
       <a href="#process" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slateDark-800 hover:text-champagne-300">Our Process</a>
       <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-200 hover:bg-slateDark-800 hover:text-champagne-300">Contact</a>
       <div class="pt-3">
-        <button onclick="openConsultationModal('General Strategy Consultation')" class="w-full gold-btn py-3.5 rounded-xl text-sm font-bold tracking-wide">
+        <button type="button" onclick="openConsultationModal('General Strategy Consultation')" class="w-full gold-btn py-3.5 rounded-xl text-sm font-bold tracking-wide">
           Book a Consultation
         </button>
       </div>
@@ -299,131 +305,131 @@
     <!-- ===================================================================== -->
     <!-- 2. HERO SECTION                                                       -->
     <!-- ===================================================================== -->
-    <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 bg-grid-pattern border-b border-white/5">
+    <section class="relative pt-24 pb-16 sm:pt-32 sm:pb-20 lg:pt-40 lg:pb-28 bg-grid-pattern border-b border-white/5">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-10 items-center">
           <!-- Left Column: Copy & CTAs -->
-          <div class="lg:col-span-7 space-y-7 text-center lg:text-left">
-            <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-slateDark-800/90 border border-champagne-500/35 text-champagne-300 text-xs sm:text-sm font-medium shadow-gold-sm">
-              <span class="w-2 h-2 rounded-full bg-champagne-400 animate-ping"></span>
-              <span>Premier Digital &amp; AI Growth Partner • Lagos, Nigeria</span>
+          <div class="lg:col-span-7 space-y-5 sm:space-y-7 text-center lg:text-left">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-full bg-slateDark-800/90 border border-champagne-500/35 text-champagne-300 text-[11px] sm:text-sm font-medium shadow-gold-sm max-w-full">
+              <span class="w-2 h-2 rounded-full bg-champagne-400 animate-ping shrink-0"></span>
+              <span class="truncate">Premier Digital &amp; AI Growth Partner • Lagos, Nigeria</span>
             </div>
 
-            <h1 class="text-4xl sm:text-5xl lg:text-[3.45rem] font-extrabold tracking-tight text-white leading-[1.12]">
+            <h1 class="text-3xl sm:text-5xl lg:text-[3.45rem] font-extrabold tracking-tight text-white leading-[1.15] lg:leading-[1.12] break-words">
               Elevating Brands Through
               <span class="font-serif italic font-bold gold-gradient-text">Strategic Design,</span>
               Digital Growth &amp; Intelligent AI
             </h1>
 
-            <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal">
+            <p class="text-sm sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-normal">
               We partner with leading institutions, ambitious SMEs, and enterprise brands across Nigeria and beyond to craft unforgettable visual identities, high-converting web platforms, and practical AI workflows that accelerate growth.
             </p>
 
             <!-- Dual CTAs -->
-            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
-              <button onclick="openConsultationModal('New Project Inquiry')" class="w-full sm:w-auto gold-btn px-8 py-4 rounded-2xl text-base font-bold flex items-center justify-center gap-2.5 cursor-pointer">
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 sm:gap-4 pt-1 sm:pt-2">
+              <button type="button" onclick="openConsultationModal('New Project Inquiry')" class="w-full sm:w-auto gold-btn px-6 sm:px-8 py-3.5 sm:py-4 rounded-2xl text-sm sm:text-base font-bold flex items-center justify-center gap-2.5 cursor-pointer">
                 <span>Start Your Project</span>
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
               </button>
-              <a href="#services" class="w-full sm:w-auto px-8 py-4 rounded-2xl text-base font-semibold text-white bg-slateDark-800/80 hover:bg-slateDark-800 border border-white/15 hover:border-champagne-400/60 transition-all flex items-center justify-center gap-2">
+              <a href="#services" class="w-full sm:w-auto px-6 sm:px-8 py-3.5 sm:py-4 rounded-2xl text-sm sm:text-base font-semibold text-white bg-slateDark-800/80 hover:bg-slateDark-800 border border-white/15 hover:border-champagne-400/60 transition-all flex items-center justify-center gap-2">
                 <span>Explore Services</span>
               </a>
             </div>
 
             <!-- Executive Trust Strip -->
-            <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs sm:text-sm text-slate-400">
+            <div class="pt-3 sm:pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-x-5 gap-y-2 text-xs sm:text-sm text-slate-400">
               <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-champagne-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <svg class="w-4 h-4 text-champagne-400 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
                 <span>ROI-Driven Campaigns</span>
               </div>
               <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-champagne-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <svg class="w-4 h-4 text-champagne-400 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
                 <span>Bespoke Brand Systems</span>
               </div>
               <div class="flex items-center gap-2">
-                <svg class="w-4 h-4 text-champagne-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                <svg class="w-4 h-4 text-champagne-400 shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
                 <span>Turnkey AI Operations</span>
               </div>
             </div>
           </div>
 
           <!-- Right Column: Interactive Executive Impact Dashboard Mockup -->
-          <div class="lg:col-span-5">
+          <div class="lg:col-span-5 w-full min-w-0">
             <div class="relative mx-auto max-w-md lg:max-w-none animate-float">
               <!-- Decorative Champagne Gold Corner Glow -->
               <div class="absolute -inset-1 rounded-3xl bg-gradient-to-tr from-champagne-500/35 via-transparent to-champagne-300/20 blur-lg opacity-80"></div>
 
-              <div class="relative glass-card rounded-3xl p-6 sm:p-7 shadow-glass">
+              <div class="relative glass-card rounded-3xl p-5 sm:p-7 shadow-glass">
                 <!-- Top Window Header -->
-                <div class="flex items-center justify-between pb-5 border-b border-white/10">
-                  <div class="flex items-center gap-2">
-                    <span class="w-3 h-3 rounded-full bg-rose-500/80"></span>
-                    <span class="w-3 h-3 rounded-full bg-champagne-400"></span>
-                    <span class="w-3 h-3 rounded-full bg-emerald-400/80"></span>
+                <div class="flex items-center justify-between pb-4 sm:pb-5 border-b border-white/10 gap-2">
+                  <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                    <span class="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-rose-500/80"></span>
+                    <span class="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-champagne-400"></span>
+                    <span class="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-emerald-400/80"></span>
                   </div>
-                  <span class="text-xs font-semibold tracking-wider uppercase text-champagne-300">Barody Growth Command</span>
+                  <span class="text-[11px] sm:text-xs font-semibold tracking-wider uppercase text-champagne-300 truncate">Barody Growth Command</span>
                 </div>
 
                 <!-- Interactive Mode Switcher inside Hero Card -->
-                <div class="mt-5 grid grid-cols-3 gap-1.5 p-1 rounded-xl bg-slateDark-950/90 border border-white/5 text-xs font-semibold" id="hero-preview-tabs">
-                  <button data-mode="growth" class="hero-tab active py-2 px-2 rounded-lg bg-gradient-to-r from-champagne-300 to-champagne-600 text-slateDark-950 font-bold transition-all cursor-pointer">Digital ROI</button>
-                  <button data-mode="brand" class="hero-tab py-2 px-2 rounded-lg text-slate-400 hover:text-white transition-all cursor-pointer">Brand Suite</button>
-                  <button data-mode="ai" class="hero-tab py-2 px-2 rounded-lg text-slate-400 hover:text-white transition-all cursor-pointer">AI Engine</button>
+                <div class="mt-4 sm:mt-5 grid grid-cols-3 gap-1 sm:gap-1.5 p-1 rounded-xl bg-slateDark-950/90 border border-white/5 text-[11px] sm:text-xs font-semibold" id="hero-preview-tabs">
+                  <button type="button" data-mode="growth" class="hero-tab active py-2 px-1.5 sm:px-2 rounded-lg bg-gradient-to-r from-champagne-300 to-champagne-600 text-slateDark-950 font-bold transition-all cursor-pointer truncate">Digital ROI</button>
+                  <button type="button" data-mode="brand" class="hero-tab py-2 px-1.5 sm:px-2 rounded-lg text-slate-400 hover:text-white transition-all cursor-pointer truncate">Brand Suite</button>
+                  <button type="button" data-mode="ai" class="hero-tab py-2 px-1.5 sm:px-2 rounded-lg text-slate-400 hover:text-white transition-all cursor-pointer truncate">AI Engine</button>
                 </div>
 
                 <!-- Dynamic Preview Content -->
-                <div id="hero-preview-body" class="mt-5 space-y-5">
-                  <!-- Populated via JS for crisp interactivity -->
+                <div id="hero-preview-body" class="mt-4 sm:mt-5 space-y-4 sm:space-y-5">
+                  <!-- Populated via JS -->
                 </div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- Trusted Organizations Banner (British Council, Smartwares N Products, Teo-inspiro International) -->
-        <div class="mt-14 pt-8 border-t border-white/10">
-          <p class="text-center text-xs font-bold uppercase tracking-[0.26em] text-slate-400 mb-6">
+        <!-- Trusted Organizations Banner -->
+        <div class="mt-12 sm:mt-14 pt-8 border-t border-white/10">
+          <p class="text-center text-[11px] sm:text-xs font-bold uppercase tracking-[0.2em] sm:tracking-[0.26em] text-slate-400 mb-5 sm:mb-6">
             Trusted by Leading Institutions &amp; Growth-Driven Enterprises
           </p>
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-4xl mx-auto">
-            <div class="glass-card rounded-2xl px-6 py-4 flex items-center justify-center gap-3 border border-champagne-500/25 hover:border-champagne-300/60 transition-colors">
-              <span class="w-2.5 h-2.5 rounded-full bg-gradient-to-r from-champagne-300 to-champagne-600"></span>
-              <span class="text-sm sm:text-base font-extrabold tracking-wide text-white">BRITISH COUNCIL</span>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 sm:gap-4 max-w-4xl mx-auto">
+            <div class="glass-card rounded-2xl px-4 sm:px-6 py-3.5 sm:py-4 flex items-center justify-center gap-2.5 border border-champagne-500/25 hover:border-champagne-300/60 transition-colors">
+              <span class="w-2.5 h-2.5 rounded-full bg-gradient-to-r from-champagne-300 to-champagne-600 shrink-0"></span>
+              <span class="text-xs sm:text-base font-extrabold tracking-wide text-white text-center">BRITISH COUNCIL</span>
             </div>
-            <div class="glass-card rounded-2xl px-6 py-4 flex items-center justify-center gap-3 border border-champagne-500/25 hover:border-champagne-300/60 transition-colors">
-              <span class="w-2.5 h-2.5 rounded-full bg-gradient-to-r from-champagne-300 to-champagne-600"></span>
-              <span class="text-sm sm:text-base font-extrabold tracking-wide text-white">SMARTWARES N PRODUCTS</span>
+            <div class="glass-card rounded-2xl px-4 sm:px-6 py-3.5 sm:py-4 flex items-center justify-center gap-2.5 border border-champagne-500/25 hover:border-champagne-300/60 transition-colors">
+              <span class="w-2.5 h-2.5 rounded-full bg-gradient-to-r from-champagne-300 to-champagne-600 shrink-0"></span>
+              <span class="text-xs sm:text-base font-extrabold tracking-wide text-white text-center">SMARTWARES N PRODUCTS</span>
             </div>
-            <div class="glass-card rounded-2xl px-6 py-4 flex items-center justify-center gap-3 border border-champagne-500/25 hover:border-champagne-300/60 transition-colors">
-              <span class="w-2.5 h-2.5 rounded-full bg-gradient-to-r from-champagne-300 to-champagne-600"></span>
-              <span class="text-sm sm:text-base font-extrabold tracking-wide text-white">TEO-INSPIRO INTERNATIONAL</span>
+            <div class="glass-card rounded-2xl px-4 sm:px-6 py-3.5 sm:py-4 flex items-center justify-center gap-2.5 border border-champagne-500/25 hover:border-champagne-300/60 transition-colors">
+              <span class="w-2.5 h-2.5 rounded-full bg-gradient-to-r from-champagne-300 to-champagne-600 shrink-0"></span>
+              <span class="text-xs sm:text-base font-extrabold tracking-wide text-white text-center">TEO-INSPIRO INTERNATIONAL</span>
             </div>
           </div>
         </div>
 
         <!-- Metrics Bar -->
-        <div class="mt-10 lg:mt-14 grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
-          <div class="glass-card rounded-2xl p-5 sm:p-6 text-center sm:text-left">
-            <p class="text-2xl sm:text-3xl lg:text-4xl font-extrabold gold-gradient-text counter" data-target="140" data-suffix="+">140+</p>
+        <div class="mt-8 sm:mt-10 lg:mt-14 grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-6">
+          <div class="glass-card rounded-2xl p-4 sm:p-6 text-center sm:text-left">
+            <p class="text-xl sm:text-3xl lg:text-4xl font-extrabold gold-gradient-text">140+</p>
             <p class="text-xs sm:text-sm font-medium text-slate-300 mt-1">Brands Elevated</p>
-            <p class="text-[11px] text-slate-500 mt-0.5">Across Lagos, Abuja &amp; West Africa</p>
+            <p class="text-[11px] text-slate-400 mt-0.5">Across Lagos, Abuja &amp; West Africa</p>
           </div>
-          <div class="glass-card rounded-2xl p-5 sm:p-6 text-center sm:text-left">
-            <p class="text-2xl sm:text-3xl lg:text-4xl font-extrabold gold-gradient-text counter" data-target="320" data-suffix="+">320+</p>
+          <div class="glass-card rounded-2xl p-4 sm:p-6 text-center sm:text-left">
+            <p class="text-xl sm:text-3xl lg:text-4xl font-extrabold gold-gradient-text">320+</p>
             <p class="text-xs sm:text-sm font-medium text-slate-300 mt-1">Campaigns Launched</p>
-            <p class="text-[11px] text-slate-500 mt-0.5">High-converting digital &amp; print assets</p>
+            <p class="text-[11px] text-slate-400 mt-0.5">High-converting digital &amp; print assets</p>
           </div>
-          <div class="glass-card rounded-2xl p-5 sm:p-6 text-center sm:text-left">
-            <p class="text-2xl sm:text-3xl lg:text-4xl font-extrabold gold-gradient-text counter" data-target="85" data-suffix="+">85+</p>
+          <div class="glass-card rounded-2xl p-4 sm:p-6 text-center sm:text-left">
+            <p class="text-xl sm:text-3xl lg:text-4xl font-extrabold gold-gradient-text">85+</p>
             <p class="text-xs sm:text-sm font-medium text-slate-300 mt-1">AI Workflows Deployed</p>
-            <p class="text-[11px] text-slate-500 mt-0.5">Saving 20+ hours/week per team</p>
+            <p class="text-[11px] text-slate-400 mt-0.5">Saving 20+ hours/week per team</p>
           </div>
-          <div class="glass-card rounded-2xl p-5 sm:p-6 text-center sm:text-left">
-            <p class="text-2xl sm:text-3xl lg:text-4xl font-extrabold gold-gradient-text counter" data-target="98" data-suffix="%">98%</p>
+          <div class="glass-card rounded-2xl p-4 sm:p-6 text-center sm:text-left">
+            <p class="text-xl sm:text-3xl lg:text-4xl font-extrabold gold-gradient-text">98%</p>
             <p class="text-xs sm:text-sm font-medium text-slate-300 mt-1">Client Satisfaction</p>
-            <p class="text-[11px] text-slate-500 mt-0.5">Long-term strategic partnerships</p>
+            <p class="text-[11px] text-slate-400 mt-0.5">Long-term strategic partnerships</p>
           </div>
         </div>
       </div>
@@ -432,19 +438,19 @@
     <!-- ===================================================================== -->
     <!-- 3. CORE SERVICES GRID + INTERACTIVE SCOPE & ESTIMATOR DRAWER          -->
     <!-- ===================================================================== -->
-    <section id="services" class="py-20 lg:py-28 relative">
+    <section id="services" class="py-16 sm:py-20 lg:py-28 relative">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <!-- Section Header -->
-        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14 reveal">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 sm:mb-14 reveal">
           <div class="max-w-2xl">
             <span class="text-xs font-bold uppercase tracking-[0.25em] text-champagne-400">Core Capabilities</span>
-            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white mt-3 leading-tight">
+            <h2 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-white mt-2 sm:mt-3 leading-tight">
               Four Pillars of Modern <span class="font-serif italic gold-gradient-text">Market Leadership</span>
             </h2>
           </div>
-          <div class="flex flex-col sm:flex-row items-start sm:items-center gap-3">
-            <button onclick="openEstimatorModal()" class="px-5 py-3 rounded-xl bg-slateDark-800 hover:bg-slateDark-700 border border-champagne-500/45 text-champagne-300 text-sm font-semibold flex items-center gap-2 transition-all cursor-pointer shadow-gold-sm">
-              <svg class="w-4 h-4 text-champagne-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            <button type="button" onclick="openEstimatorModal()" class="w-full sm:w-auto justify-center px-5 py-3.5 sm:py-3 rounded-xl bg-slateDark-800 hover:bg-slateDark-700 border border-champagne-500/45 text-champagne-300 text-sm font-semibold flex items-center gap-2 transition-all cursor-pointer shadow-gold-sm">
+              <svg class="w-4 h-4 text-champagne-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
               </svg>
               <span>Interactive Scope &amp; Estimator</span>
@@ -452,39 +458,44 @@
           </div>
         </div>
 
-        <!-- 4 Core Services Cards -->
+        <!-- 4 Core Services Cards (All <li> tags properly closed) -->
         <div class="grid md:grid-cols-2 gap-6 lg:gap-8">
           <!-- Service 1: Digital Marketing & Brand Growth -->
-          <div class="glass-card glass-card-hover rounded-3xl p-7 sm:p-8 flex flex-col justify-between reveal">
+          <div class="glass-card glass-card-hover rounded-3xl p-6 sm:p-8 flex flex-col justify-between reveal">
             <div>
               <div class="flex items-start justify-between gap-4">
-                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-champagne-500/20 to-champagne-700/10 border border-champagne-500/35 flex items-center justify-center text-champagne-300">
-                  <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-champagne-500/20 to-champagne-700/10 border border-champagne-500/35 flex items-center justify-center text-champagne-300 shrink-0">
+                  <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
                   </svg>
                 </div>
-                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/5 text-champagne-300 border border-champagne-500/25">01 • Growth</span>
+                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/5 text-champagne-300 border border-champagne-500/25 shrink-0">01 • Growth</span>
               </div>
 
-              <h3 class="text-xl sm:text-2xl font-bold text-white mt-6">Digital Marketing &amp; Brand Growth</h3>
-              <p class="text-slate-300 text-sm sm:text-base mt-3 leading-relaxed">
+              <h3 class="text-xl sm:text-2xl font-bold text-white mt-5 sm:mt-6">Digital Marketing &amp; Brand Growth</h3>
+              <p class="text-slate-300 text-sm sm:text-base mt-2.5 sm:mt-3 leading-relaxed">
                 Turn attention into measurable revenue. We engineer data-backed social media strategies, precision paid ad campaigns, and conversion funnels tailored for Nigerian and global markets.
               </p>
 
-              <ul class="mt-6 space-y-2.5 text-sm text-slate-300">
-                <li class="flex items-center gap-2.5">
-                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400"></span>
+              <ul class="mt-5 sm:mt-6 space-y-2.5 text-sm text-slate-300">
+                <li class="flex items-start gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400 mt-2 shrink-0"></span>
                   <span>Social Media Strategy &amp; Executive Content Management</span>
                 </li>
-                <li class="flex items-center gap-2.5">
-                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400"></span>
+                <li class="flex items-start gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400 mt-2 shrink-0"></span>
                   <span>Targeted Meta, Google &amp; LinkedIn Ad Campaigns</span>
                 </li>
-                <li class="flex items-center gap-2.5">
-                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400"></span>
-            <div class="mt-8 pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+                <li class="flex items-start gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400 mt-2 shrink-0"></span>
+                  <span>Lead Generation Funnels, Analytics &amp; ROI Reporting</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-7 pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
               <div class="flex items-center gap-4">
-                <button onclick="openServiceDetail('marketing')" class="text-sm font-bold text-champagne-300 hover:text-champagne-200 flex items-center gap-1.5 cursor-pointer group">
+                <button type="button" onclick="openServiceDetail('marketing')" class="text-sm font-bold text-champagne-300 hover:text-champagne-200 flex items-center gap-1.5 cursor-pointer group">
                   <span>Inspect Deliverables</span>
                   <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
                 </button>
@@ -492,43 +503,48 @@
                   Full Service Page
                 </a>
               </div>
-              <button onclick="openConsultationModal('Digital Marketing & Brand Growth')" class="text-xs font-semibold px-3.5 py-2 rounded-lg bg-white/5 hover:bg-gradient-to-r hover:from-champagne-300 hover:to-champagne-600 hover:text-slateDark-950 text-slate-200 transition-all cursor-pointer">
+              <button type="button" onclick="openConsultationModal('Digital Marketing & Brand Growth')" class="text-xs font-semibold px-3.5 py-2 rounded-lg bg-white/5 hover:bg-gradient-to-r hover:from-champagne-300 hover:to-champagne-600 hover:text-slateDark-950 text-slate-200 transition-all cursor-pointer">
                 Request Proposal
               </button>
             </div>
           </div>
 
           <!-- Service 2: Graphic Design & Visual Identity -->
-          <div class="glass-card glass-card-hover rounded-3xl p-7 sm:p-8 flex flex-col justify-between reveal">
+          <div class="glass-card glass-card-hover rounded-3xl p-6 sm:p-8 flex flex-col justify-between reveal">
             <div>
               <div class="flex items-start justify-between gap-4">
-                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-champagne-500/20 to-champagne-700/10 border border-champagne-500/35 flex items-center justify-center text-champagne-300">
-                  <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-champagne-500/20 to-champagne-700/10 border border-champagne-500/35 flex items-center justify-center text-champagne-300 shrink-0">
+                  <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01" />
                   </svg>
                 </div>
-                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/5 text-champagne-300 border border-champagne-500/25">02 • Identity</span>
+                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/5 text-champagne-300 border border-champagne-500/25 shrink-0">02 • Identity</span>
               </div>
 
-              <h3 class="text-xl sm:text-2xl font-bold text-white mt-6">Graphic Design &amp; Visual Identity</h3>
-              <p class="text-slate-300 text-sm sm:text-base mt-3 leading-relaxed">
+              <h3 class="text-xl sm:text-2xl font-bold text-white mt-5 sm:mt-6">Graphic Design &amp; Visual Identity</h3>
+              <p class="text-slate-300 text-sm sm:text-base mt-2.5 sm:mt-3 leading-relaxed">
                 Command instant authority at every touchpoint. From iconic brand systems to high-impact promotional product flyers and investor-ready pitch decks, we design visuals that sell.
               </p>
 
-              <ul class="mt-6 space-y-2.5 text-sm text-slate-300">
-                <li class="flex items-center gap-2.5">
-                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400"></span>
+              <ul class="mt-5 sm:mt-6 space-y-2.5 text-sm text-slate-300">
+                <li class="flex items-start gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400 mt-2 shrink-0"></span>
                   <span>Complete Brand Identity, Logos &amp; Style Guidelines</span>
                 </li>
-                <li class="flex items-center gap-2.5">
-                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400"></span>
+                <li class="flex items-start gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400 mt-2 shrink-0"></span>
                   <span>Promotional Product Flyers, Packaging &amp; Print Collateral</span>
                 </li>
-                <li class="flex items-center gap-2.5">
-                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400"></span>
-            <div class="mt-8 pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+                <li class="flex items-start gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400 mt-2 shrink-0"></span>
+                  <span>Executive Pitch Decks, Profiles &amp; Campaign Visuals</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-7 pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
               <div class="flex items-center gap-4">
-                <button onclick="openServiceDetail('design')" class="text-sm font-bold text-champagne-300 hover:text-champagne-200 flex items-center gap-1.5 cursor-pointer group">
+                <button type="button" onclick="openServiceDetail('design')" class="text-sm font-bold text-champagne-300 hover:text-champagne-200 flex items-center gap-1.5 cursor-pointer group">
                   <span>Inspect Deliverables</span>
                   <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
                 </button>
@@ -536,43 +552,48 @@
                   Full Service Page
                 </a>
               </div>
-              <button onclick="openConsultationModal('Graphic Design & Visual Identity')" class="text-xs font-semibold px-3.5 py-2 rounded-lg bg-white/5 hover:bg-gradient-to-r hover:from-champagne-300 hover:to-champagne-600 hover:text-slateDark-950 text-slate-200 transition-all cursor-pointer">
+              <button type="button" onclick="openConsultationModal('Graphic Design & Visual Identity')" class="text-xs font-semibold px-3.5 py-2 rounded-lg bg-white/5 hover:bg-gradient-to-r hover:from-champagne-300 hover:to-champagne-600 hover:text-slateDark-950 text-slate-200 transition-all cursor-pointer">
                 Request Proposal
               </button>
             </div>
           </div>
 
           <!-- Service 3: Web Solutions & Digital Experiences -->
-          <div class="glass-card glass-card-hover rounded-3xl p-7 sm:p-8 flex flex-col justify-between reveal">
+          <div class="glass-card glass-card-hover rounded-3xl p-6 sm:p-8 flex flex-col justify-between reveal">
             <div>
               <div class="flex items-start justify-between gap-4">
-                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-champagne-500/20 to-champagne-700/10 border border-champagne-500/35 flex items-center justify-center text-champagne-300">
-                  <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-champagne-500/20 to-champagne-700/10 border border-champagne-500/35 flex items-center justify-center text-champagne-300 shrink-0">
+                  <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
                   </svg>
                 </div>
-                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/5 text-champagne-300 border border-champagne-500/25">03 • Web</span>
+                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-white/5 text-champagne-300 border border-champagne-500/25 shrink-0">03 • Web</span>
               </div>
 
-              <h3 class="text-xl sm:text-2xl font-bold text-white mt-6">Web Solutions &amp; Digital Experiences</h3>
-              <p class="text-slate-300 text-sm sm:text-base mt-3 leading-relaxed">
+              <h3 class="text-xl sm:text-2xl font-bold text-white mt-5 sm:mt-6">Web Solutions &amp; Digital Experiences</h3>
+              <p class="text-slate-300 text-sm sm:text-base mt-2.5 sm:mt-3 leading-relaxed">
                 Your digital flagship built for speed, trust, and conversions. We architect bespoke corporate websites, seamless e-commerce storefronts, and mobile-first customer portals.
               </p>
 
-              <ul class="mt-6 space-y-2.5 text-sm text-slate-300">
-                <li class="flex items-center gap-2.5">
-                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400"></span>
+              <ul class="mt-5 sm:mt-6 space-y-2.5 text-sm text-slate-300">
+                <li class="flex items-start gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400 mt-2 shrink-0"></span>
                   <span>High-Converting Corporate &amp; Executive Websites</span>
                 </li>
-                <li class="flex items-center gap-2.5">
-                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400"></span>
+                <li class="flex items-start gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400 mt-2 shrink-0"></span>
                   <span>E-Commerce Storefronts with Local &amp; Global Payments</span>
                 </li>
-                <li class="flex items-center gap-2.5">
-                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400"></span>
-            <div class="mt-8 pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+                <li class="flex items-start gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400 mt-2 shrink-0"></span>
+                  <span>Mobile-First Speed Optimization, SEO &amp; Booking Flows</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-7 pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
               <div class="flex items-center gap-4">
-                <button onclick="openServiceDetail('web')" class="text-sm font-bold text-champagne-300 hover:text-champagne-200 flex items-center gap-1.5 cursor-pointer group">
+                <button type="button" onclick="openServiceDetail('web')" class="text-sm font-bold text-champagne-300 hover:text-champagne-200 flex items-center gap-1.5 cursor-pointer group">
                   <span>Inspect Deliverables</span>
                   <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
                 </button>
@@ -580,43 +601,48 @@
                   Full Service Page
                 </a>
               </div>
-              <button onclick="openConsultationModal('Web Solutions & Digital Experiences')" class="text-xs font-semibold px-3.5 py-2 rounded-lg bg-white/5 hover:bg-gradient-to-r hover:from-champagne-300 hover:to-champagne-600 hover:text-slateDark-950 text-slate-200 transition-all cursor-pointer">
+              <button type="button" onclick="openConsultationModal('Web Solutions & Digital Experiences')" class="text-xs font-semibold px-3.5 py-2 rounded-lg bg-white/5 hover:bg-gradient-to-r hover:from-champagne-300 hover:to-champagne-600 hover:text-slateDark-950 text-slate-200 transition-all cursor-pointer">
                 Request Proposal
               </button>
             </div>
           </div>
 
           <!-- Service 4: AI Support & Business Automation -->
-          <div class="glass-card glass-card-hover rounded-3xl p-7 sm:p-8 flex flex-col justify-between reveal">
+          <div class="glass-card glass-card-hover rounded-3xl p-6 sm:p-8 flex flex-col justify-between reveal">
             <div>
               <div class="flex items-start justify-between gap-4">
-                <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-champagne-500/20 to-champagne-700/10 border border-champagne-500/35 flex items-center justify-center text-champagne-300">
-                  <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-br from-champagne-500/20 to-champagne-700/10 border border-champagne-500/35 flex items-center justify-center text-champagne-300 shrink-0">
+                  <svg class="w-6 h-6 sm:w-7 sm:h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                   </svg>
                 </div>
-                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-champagne-500/20 text-champagne-300 border border-champagne-500/40">04 • AI Edge</span>
+                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-champagne-500/20 text-champagne-300 border border-champagne-500/40 shrink-0">04 • AI Edge</span>
               </div>
 
-              <h3 class="text-xl sm:text-2xl font-bold text-white mt-6">AI Support &amp; Business Automation</h3>
-              <p class="text-slate-300 text-sm sm:text-base mt-3 leading-relaxed">
+              <h3 class="text-xl sm:text-2xl font-bold text-white mt-5 sm:mt-6">AI Support &amp; Business Automation</h3>
+              <p class="text-slate-300 text-sm sm:text-base mt-2.5 sm:mt-3 leading-relaxed">
                 Practical artificial intelligence that eliminates repetitive busywork. We deploy 24/7 WhatsApp &amp; web customer assistants, automated lead qualification, and smart internal workflows.
               </p>
 
-              <ul class="mt-6 space-y-2.5 text-sm text-slate-300">
-                <li class="flex items-center gap-2.5">
-                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400"></span>
+              <ul class="mt-5 sm:mt-6 space-y-2.5 text-sm text-slate-300">
+                <li class="flex items-start gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400 mt-2 shrink-0"></span>
                   <span>24/7 AI Customer Support Agents (Web &amp; WhatsApp)</span>
                 </li>
-                <li class="flex items-center gap-2.5">
-                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400"></span>
+                <li class="flex items-start gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400 mt-2 shrink-0"></span>
                   <span>Custom CRM, Invoicing &amp; Operations Automation</span>
                 </li>
-                <li class="flex items-center gap-2.5">
-                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400"></span>
-            <div class="mt-8 pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+                <li class="flex items-start gap-2.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-champagne-400 mt-2 shrink-0"></span>
+                  <span>Executive AI Playbooks &amp; Staff Productivity Training</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-7 pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
               <div class="flex items-center gap-4">
-                <button onclick="openServiceDetail('ai')" class="text-sm font-bold text-champagne-300 hover:text-champagne-200 flex items-center gap-1.5 cursor-pointer group">
+                <button type="button" onclick="openServiceDetail('ai')" class="text-sm font-bold text-champagne-300 hover:text-champagne-200 flex items-center gap-1.5 cursor-pointer group">
                   <span>Inspect Deliverables</span>
                   <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
                 </button>
@@ -624,7 +650,7 @@
                   Full Service Page
                 </a>
               </div>
-              <button onclick="openConsultationModal('AI Support & Business Automation')" class="text-xs font-semibold px-3.5 py-2 rounded-lg bg-white/5 hover:bg-gradient-to-r hover:from-champagne-300 hover:to-champagne-600 hover:text-slateDark-950 text-slate-200 transition-all cursor-pointer">
+              <button type="button" onclick="openConsultationModal('AI Support & Business Automation')" class="text-xs font-semibold px-3.5 py-2 rounded-lg bg-white/5 hover:bg-gradient-to-r hover:from-champagne-300 hover:to-champagne-600 hover:text-slateDark-950 text-slate-200 transition-all cursor-pointer">
                 Request Proposal
               </button>
             </div>
@@ -636,39 +662,39 @@
     <!-- ===================================================================== -->
     <!-- 4. FEATURED WORK / PORTFOLIO SHOWCASE                                 -->
     <!-- ===================================================================== -->
-    <section id="portfolio" class="py-20 lg:py-28 bg-slateDark-950/60 border-y border-white/5">
+    <section id="portfolio" class="py-16 sm:py-20 lg:py-28 bg-slateDark-950/60 border-y border-white/5">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <!-- Header & Filter Tabs -->
-        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12 reveal">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 sm:gap-8 mb-10 sm:mb-12 reveal">
           <div>
             <span class="text-xs font-bold uppercase tracking-[0.25em] text-champagne-400">Selected Case Studies</span>
-            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white mt-3">
+            <h2 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-white mt-2 sm:mt-3">
               Crafted for <span class="font-serif italic gold-gradient-text">Measurable Impact</span>
             </h2>
           </div>
 
           <!-- Filter Buttons -->
           <div class="flex flex-wrap gap-2" id="portfolio-filters">
-            <button data-filter="all" class="portfolio-filter active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-champagne-300 to-champagne-600 text-slateDark-950 transition-all cursor-pointer">
+            <button type="button" data-filter="all" class="portfolio-filter active px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-champagne-300 to-champagne-600 text-slateDark-950 transition-all cursor-pointer">
               All Work
             </button>
-            <button data-filter="brand" class="portfolio-filter px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slateDark-800 text-slate-300 hover:text-white border border-white/10 transition-all cursor-pointer">
+            <button type="button" data-filter="brand" class="portfolio-filter px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slateDark-800 text-slate-300 hover:text-white border border-white/10 transition-all cursor-pointer">
               Brand &amp; Flyers
             </button>
-            <button data-filter="web" class="portfolio-filter px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slateDark-800 text-slate-300 hover:text-white border border-white/10 transition-all cursor-pointer">
+            <button type="button" data-filter="web" class="portfolio-filter px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slateDark-800 text-slate-300 hover:text-white border border-white/10 transition-all cursor-pointer">
               Web Platforms
             </button>
-            <button data-filter="campaigns" class="portfolio-filter px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slateDark-800 text-slate-300 hover:text-white border border-white/10 transition-all cursor-pointer">
+            <button type="button" data-filter="campaigns" class="portfolio-filter px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slateDark-800 text-slate-300 hover:text-white border border-white/10 transition-all cursor-pointer">
               Digital Campaigns
             </button>
-            <button data-filter="ai" class="portfolio-filter px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slateDark-800 text-slate-300 hover:text-white border border-white/10 transition-all cursor-pointer">
+            <button type="button" data-filter="ai" class="portfolio-filter px-3.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slateDark-800 text-slate-300 hover:text-white border border-white/10 transition-all cursor-pointer">
               AI Solutions
             </button>
           </div>
         </div>
 
-        <!-- Portfolio Grid (Rendered dynamically via JS with rich bespoke SVG/CSS mockups) -->
-        <div id="portfolio-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+        <!-- Portfolio Grid -->
+        <div id="portfolio-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7">
           <!-- Cards populated on load -->
         </div>
       </div>
@@ -677,82 +703,82 @@
     <!-- ===================================================================== -->
     <!-- 5. THE AI ADVANTAGE / BUSINESS GROWTH & AI READINESS EXPLORER         -->
     <!-- ===================================================================== -->
-    <section id="ai-edge" class="py-20 lg:py-28 relative">
+    <section id="ai-edge" class="py-16 sm:py-20 lg:py-28 relative">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+        <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-14 reveal">
           <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-champagne-500/15 border border-champagne-500/35 text-champagne-300 text-xs font-bold uppercase tracking-[0.2em]">
             Interactive Strategy Tool
           </span>
-          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white mt-4 leading-tight">
+          <h2 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-white mt-3 sm:mt-4 leading-tight">
             Business Growth &amp; <span class="font-serif italic gold-gradient-text">AI Readiness Explorer</span>
           </h2>
-          <p class="text-slate-300 text-sm sm:text-base mt-4">
-            Select your primary business priority below to generate an instant, executive-ready Barody Consult roadmap—complete with recommended tools, timeline, and expected business impact.
+          <p class="text-slate-300 text-sm sm:text-base mt-3 sm:mt-4">
+            Select your primary business priority below to generate an instant, executive-ready Barody Consult roadmap—complete with recommended milestones and expected business impact.
           </p>
         </div>
 
         <!-- Interactive Explorer Container -->
-        <div class="glass-card rounded-3xl p-6 sm:p-8 lg:p-10 shadow-glass reveal">
-          <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <div class="glass-card rounded-3xl p-5 sm:p-8 lg:p-10 shadow-glass reveal">
+          <div class="grid lg:grid-cols-12 gap-6 sm:gap-8 items-start">
             <!-- Left: Goal Selection Pills -->
-            <div class="lg:col-span-5 space-y-3">
-              <p class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-3">1. Select Your Primary Objective</p>
+            <div class="lg:col-span-5 space-y-3 min-w-0">
+              <p class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-2">1. Select Your Primary Objective</p>
 
-              <button data-goal="sales" class="goal-btn active w-full text-left p-4 rounded-2xl border border-champagne-500 bg-champagne-500/15 transition-all flex items-center justify-between gap-3 cursor-pointer">
-                <div class="flex items-center gap-3.5">
+              <button type="button" data-goal="sales" class="goal-btn active w-full text-left p-3.5 sm:p-4 rounded-2xl border border-champagne-500 bg-champagne-500/15 transition-all flex items-center justify-between gap-3 cursor-pointer">
+                <div class="flex items-center gap-3 min-w-0">
                   <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-champagne-300 to-champagne-600 text-slateDark-950 flex items-center justify-center font-bold shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
                   </div>
-                  <div>
-                    <p class="font-bold text-white text-sm sm:text-base">Boost Online Sales &amp; Leads</p>
-                    <p class="text-xs text-slate-300">Targeted ads, funnels &amp; social growth</p>
+                  <div class="min-w-0">
+                    <p class="font-bold text-white text-sm sm:text-base truncate">Boost Online Sales &amp; Leads</p>
+                    <p class="text-xs text-slate-300 truncate">Targeted ads, funnels &amp; social growth</p>
                   </div>
                 </div>
-                <span class="text-champagne-300 font-bold">→</span>
+                <span class="text-champagne-300 font-bold shrink-0">→</span>
               </button>
 
-              <button data-goal="brand" class="goal-btn w-full text-left p-4 rounded-2xl border border-white/10 bg-slateDark-950/60 hover:border-champagne-500/45 transition-all flex items-center justify-between gap-3 cursor-pointer">
-                <div class="flex items-center gap-3.5">
+              <button type="button" data-goal="brand" class="goal-btn w-full text-left p-3.5 sm:p-4 rounded-2xl border border-white/10 bg-slateDark-950/60 hover:border-champagne-500/45 transition-all flex items-center justify-between gap-3 cursor-pointer">
+                <div class="flex items-center gap-3 min-w-0">
                   <div class="w-10 h-10 rounded-xl bg-slateDark-800 text-champagne-300 flex items-center justify-center font-bold shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg>
                   </div>
-                  <div>
-                    <p class="font-bold text-white text-sm sm:text-base">Refresh Brand &amp; Product Visuals</p>
-                    <p class="text-xs text-slate-400">Premium identity, flyers &amp; pitch decks</p>
+                  <div class="min-w-0">
+                    <p class="font-bold text-white text-sm sm:text-base truncate">Refresh Brand &amp; Product Visuals</p>
+                    <p class="text-xs text-slate-400 truncate">Premium identity, flyers &amp; pitch decks</p>
                   </div>
                 </div>
-                <span class="text-slate-500 font-bold">→</span>
+                <span class="text-slate-500 font-bold shrink-0">→</span>
               </button>
 
-              <button data-goal="automate" class="goal-btn w-full text-left p-4 rounded-2xl border border-white/10 bg-slateDark-950/60 hover:border-champagne-500/45 transition-all flex items-center justify-between gap-3 cursor-pointer">
-                <div class="flex items-center gap-3.5">
+              <button type="button" data-goal="automate" class="goal-btn w-full text-left p-3.5 sm:p-4 rounded-2xl border border-white/10 bg-slateDark-950/60 hover:border-champagne-500/45 transition-all flex items-center justify-between gap-3 cursor-pointer">
+                <div class="flex items-center gap-3 min-w-0">
                   <div class="w-10 h-10 rounded-xl bg-slateDark-800 text-champagne-300 flex items-center justify-center font-bold shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
                   </div>
-                  <div>
-                    <p class="font-bold text-white text-sm sm:text-base">Automate Customer Workflows</p>
-                    <p class="text-xs text-slate-400">24/7 AI support, WhatsApp &amp; CRM bots</p>
+                  <div class="min-w-0">
+                    <p class="font-bold text-white text-sm sm:text-base truncate">Automate Customer Workflows</p>
+                    <p class="text-xs text-slate-400 truncate">24/7 AI support, WhatsApp &amp; CRM bots</p>
                   </div>
                 </div>
-                <span class="text-slate-500 font-bold">→</span>
+                <span class="text-slate-500 font-bold shrink-0">→</span>
               </button>
 
-              <button data-goal="website" class="goal-btn w-full text-left p-4 rounded-2xl border border-white/10 bg-slateDark-950/60 hover:border-champagne-500/45 transition-all flex items-center justify-between gap-3 cursor-pointer">
-                <div class="flex items-center gap-3.5">
+              <button type="button" data-goal="website" class="goal-btn w-full text-left p-3.5 sm:p-4 rounded-2xl border border-white/10 bg-slateDark-950/60 hover:border-champagne-500/45 transition-all flex items-center justify-between gap-3 cursor-pointer">
+                <div class="flex items-center gap-3 min-w-0">
                   <div class="w-10 h-10 rounded-xl bg-slateDark-800 text-champagne-300 flex items-center justify-center font-bold shrink-0">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
                   </div>
-                  <div>
-                    <p class="font-bold text-white text-sm sm:text-base">Launch a Modern Website</p>
-                    <p class="text-xs text-slate-400">Corporate flagship or e-commerce store</p>
+                  <div class="min-w-0">
+                    <p class="font-bold text-white text-sm sm:text-base truncate">Launch a Modern Website</p>
+                    <p class="text-xs text-slate-400 truncate">Corporate flagship or e-commerce store</p>
                   </div>
                 </div>
-                <span class="text-slate-500 font-bold">→</span>
+                <span class="text-slate-500 font-bold shrink-0">→</span>
               </button>
             </div>
 
             <!-- Right: Tailored Strategic Roadmap Output -->
-            <div class="lg:col-span-7 bg-slateDark-950/90 border border-champagne-500/30 rounded-2xl p-6 sm:p-8" id="roadmap-output">
+            <div class="lg:col-span-7 bg-slateDark-950/90 border border-champagne-500/30 rounded-2xl p-5 sm:p-8 min-w-0" id="roadmap-output">
               <!-- Populated dynamically via JS -->
             </div>
           </div>
@@ -763,18 +789,18 @@
     <!-- ===================================================================== -->
     <!-- 6. CLIENT PROCESS & EXECUTIVE TESTIMONIALS                            -->
     <!-- ===================================================================== -->
-    <section id="process" class="py-20 lg:py-28 bg-slateDark-950/60 border-y border-white/5">
+    <section id="process" class="py-16 sm:py-20 lg:py-28 bg-slateDark-950/60 border-y border-white/5">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <!-- 4-Step Streamlined Process -->
-        <div class="max-w-3xl mb-14 reveal">
+        <div class="max-w-3xl mb-10 sm:mb-14 reveal">
           <span class="text-xs font-bold uppercase tracking-[0.25em] text-champagne-400">How We Deliver</span>
-          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white mt-3">
+          <h2 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-white mt-2 sm:mt-3">
             A Disciplined, <span class="font-serif italic gold-gradient-text">Executive-First Process</span>
           </h2>
         </div>
 
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-24">
-          <div class="glass-card rounded-3xl p-6 sm:p-7 relative reveal">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6 mb-16 sm:mb-24">
+          <div class="glass-card rounded-3xl p-6 relative reveal">
             <span class="text-4xl font-serif font-bold text-champagne-500/25 absolute top-5 right-6">01</span>
             <div class="w-11 h-11 rounded-xl bg-champagne-500/20 border border-champagne-500/35 text-champagne-300 flex items-center justify-center font-bold mb-5">1</div>
             <h3 class="text-lg font-bold text-white">Discovery &amp; Strategy</h3>
@@ -783,7 +809,7 @@
             </p>
           </div>
 
-          <div class="glass-card rounded-3xl p-6 sm:p-7 relative reveal">
+          <div class="glass-card rounded-3xl p-6 relative reveal">
             <span class="text-4xl font-serif font-bold text-champagne-500/25 absolute top-5 right-6">02</span>
             <div class="w-11 h-11 rounded-xl bg-champagne-500/20 border border-champagne-500/35 text-champagne-300 flex items-center justify-center font-bold mb-5">2</div>
             <h3 class="text-lg font-bold text-white">Creative &amp; Technical Execution</h3>
@@ -792,7 +818,7 @@
             </p>
           </div>
 
-          <div class="glass-card rounded-3xl p-6 sm:p-7 relative reveal">
+          <div class="glass-card rounded-3xl p-6 relative reveal">
             <span class="text-4xl font-serif font-bold text-champagne-500/25 absolute top-5 right-6">03</span>
             <div class="w-11 h-11 rounded-xl bg-champagne-500/20 border border-champagne-500/35 text-champagne-300 flex items-center justify-center font-bold mb-5">3</div>
             <h3 class="text-lg font-bold text-white">Launch &amp; Optimization</h3>
@@ -801,7 +827,7 @@
             </p>
           </div>
 
-          <div class="glass-card rounded-3xl p-6 sm:p-7 relative reveal">
+          <div class="glass-card rounded-3xl p-6 relative reveal">
             <span class="text-4xl font-serif font-bold text-champagne-500/25 absolute top-5 right-6">04</span>
             <div class="w-11 h-11 rounded-xl bg-champagne-500/20 border border-champagne-500/35 text-champagne-300 flex items-center justify-center font-bold mb-5">4</div>
             <h3 class="text-lg font-bold text-white">Ongoing Growth Support</h3>
@@ -813,10 +839,10 @@
 
         <!-- Executive Client Testimonials -->
         <div class="reveal">
-          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 sm:mb-10">
             <div>
               <span class="text-xs font-bold uppercase tracking-[0.25em] text-champagne-400">Client Endorsements</span>
-              <h3 class="text-2xl sm:text-3xl font-extrabold text-white mt-2">Trusted by Visionary Leaders &amp; Institutions</h3>
+              <h3 class="text-xl sm:text-3xl font-extrabold text-white mt-2">Trusted by Visionary Leaders &amp; Institutions</h3>
             </div>
             <div class="flex items-center gap-1 text-champagne-400 text-sm font-semibold">
               <span>★★★★★</span>
@@ -824,12 +850,12 @@
             </div>
           </div>
 
-          <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+          <div class="grid md:grid-cols-2 gap-6 sm:gap-8 max-w-5xl mx-auto">
             <!-- Testimonial 1: Steve Okafor, CEO, Smartwares N Products -->
-            <div class="glass-card rounded-3xl p-8 flex flex-col justify-between border border-champagne-500/25">
+            <div class="glass-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between border border-champagne-500/25">
               <div>
-                <div class="flex items-center justify-between mb-4">
-                  <div class="text-champagne-400 text-lg">★★★★★</div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                  <div class="text-champagne-400 text-base sm:text-lg">★★★★★</div>
                   <span class="px-3 py-1 rounded-full text-[11px] font-bold bg-champagne-500/15 text-champagne-300 border border-champagne-500/30">
                     Smartwares N Products
                   </span>
@@ -839,21 +865,21 @@
                 </p>
               </div>
               <div class="mt-6 pt-5 border-t border-white/10 flex items-center gap-3.5">
-                <div class="w-12 h-12 rounded-full bg-gradient-to-br from-champagne-300 to-champagne-600 text-slateDark-950 font-extrabold flex items-center justify-center text-sm shadow-gold-sm">
+                <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-champagne-300 to-champagne-600 text-slateDark-950 font-extrabold flex items-center justify-center text-sm shadow-gold-sm shrink-0">
                   SO
                 </div>
                 <div>
-                  <p class="font-bold text-white text-base">Steve Okafor</p>
+                  <p class="font-bold text-white text-sm sm:text-base">Steve Okafor</p>
                   <p class="text-xs text-slate-400">CEO, Smartwares N Products</p>
                 </div>
               </div>
             </div>
 
             <!-- Testimonial 2: Dr. Oghenefego Ofili, Teo-inspiro International -->
-            <div class="glass-card rounded-3xl p-8 flex flex-col justify-between border border-champagne-500/25">
+            <div class="glass-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between border border-champagne-500/25">
               <div>
-                <div class="flex items-center justify-between mb-4">
-                  <div class="text-champagne-400 text-lg">★★★★★</div>
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                  <div class="text-champagne-400 text-base sm:text-lg">★★★★★</div>
                   <span class="px-3 py-1 rounded-full text-[11px] font-bold bg-champagne-500/15 text-champagne-300 border border-champagne-500/30">
                     Teo-inspiro International
                   </span>
@@ -863,11 +889,11 @@
                 </p>
               </div>
               <div class="mt-6 pt-5 border-t border-white/10 flex items-center gap-3.5">
-                <div class="w-12 h-12 rounded-full bg-gradient-to-br from-champagne-300 to-champagne-600 text-slateDark-950 font-extrabold flex items-center justify-center text-sm shadow-gold-sm">
+                <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-champagne-300 to-champagne-600 text-slateDark-950 font-extrabold flex items-center justify-center text-sm shadow-gold-sm shrink-0">
                   OO
                 </div>
                 <div>
-                  <p class="font-bold text-white text-base">Dr. Oghenefego Ofili</p>
+                  <p class="font-bold text-white text-sm sm:text-base">Dr. Oghenefego Ofili</p>
                   <p class="text-xs text-slate-400">Teo-inspiro International</p>
                 </div>
               </div>
@@ -880,13 +906,13 @@
     <!-- ===================================================================== -->
     <!-- 7. CONTACT & CONSULTATION SECTION                                     -->
     <!-- ===================================================================== -->
-    <section id="contact" class="py-20 lg:py-28 relative">
+    <section id="contact" class="py-16 sm:py-20 lg:py-28 relative">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-start">
           <!-- Left Column: Direct Executive Contact Details -->
-          <div class="lg:col-span-5 space-y-6 reveal">
+          <div class="lg:col-span-5 space-y-5 sm:space-y-6 reveal min-w-0">
             <span class="text-xs font-bold uppercase tracking-[0.25em] text-champagne-400">Initiate a Conversation</span>
-            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight">
+            <h2 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight">
               Ready to <span class="font-serif italic gold-gradient-text">Elevate Your Brand?</span>
             </h2>
             <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
@@ -894,80 +920,80 @@
             </p>
 
             <!-- Direct Contact Cards -->
-            <div class="space-y-4 pt-2">
-              <a href="tel:+2348034292230" class="glass-card rounded-2xl p-4 flex items-center gap-4 hover:border-champagne-300/60 transition-colors group">
-                <div class="w-12 h-12 rounded-xl bg-champagne-500/20 border border-champagne-500/35 text-champagne-300 flex items-center justify-center shrink-0 group-hover:bg-gradient-to-br group-hover:from-champagne-300 group-hover:to-champagne-600 group-hover:text-slateDark-950 transition-all">
+            <div class="space-y-3.5 sm:space-y-4 pt-1">
+              <a href="tel:+2348034292230" class="glass-card rounded-2xl p-4 flex items-center gap-3.5 sm:gap-4 hover:border-champagne-300/60 transition-colors group">
+                <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-champagne-500/20 border border-champagne-500/35 text-champagne-300 flex items-center justify-center shrink-0 group-hover:bg-gradient-to-br group-hover:from-champagne-300 group-hover:to-champagne-600 group-hover:text-slateDark-950 transition-all">
                   <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
                 </div>
-                <div>
-                  <p class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Direct Executive Line</p>
-                  <p class="text-base font-bold text-white mt-0.5">+234 803 429 2230 <span class="text-xs font-normal text-slate-400">(08034292230)</span></p>
+                <div class="min-w-0">
+                  <p class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">Direct Executive Line</p>
+                  <p class="text-sm sm:text-base font-bold text-white mt-0.5 truncate">+234 803 429 2230 <span class="text-xs font-normal text-slate-400">(08034292230)</span></p>
                 </div>
               </a>
 
-              <a href="mailto:barodyconsult@gmail.com" class="glass-card rounded-2xl p-4 flex items-center gap-4 hover:border-champagne-300/60 transition-colors group">
-                <div class="w-12 h-12 rounded-xl bg-champagne-500/20 border border-champagne-500/35 text-champagne-300 flex items-center justify-center shrink-0 group-hover:bg-gradient-to-br group-hover:from-champagne-300 group-hover:to-champagne-600 group-hover:text-slateDark-950 transition-all">
+              <a href="mailto:barodyconsult@gmail.com" class="glass-card rounded-2xl p-4 flex items-center gap-3.5 sm:gap-4 hover:border-champagne-300/60 transition-colors group">
+                <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-champagne-500/20 border border-champagne-500/35 text-champagne-300 flex items-center justify-center shrink-0 group-hover:bg-gradient-to-br group-hover:from-champagne-300 group-hover:to-champagne-600 group-hover:text-slateDark-950 transition-all">
                   <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
                 </div>
-                <div>
-                  <p class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Official Email</p>
-                  <p class="text-base font-bold text-white mt-0.5">barodyconsult@gmail.com</p>
+                <div class="min-w-0">
+                  <p class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">Official Email</p>
+                  <p class="text-sm sm:text-base font-bold text-white mt-0.5 break-all">barodyconsult@gmail.com</p>
                 </div>
               </a>
 
-              <div class="glass-card rounded-2xl p-4 flex items-center gap-4">
-                <div class="w-12 h-12 rounded-xl bg-champagne-500/20 border border-champagne-500/35 text-champagne-300 flex items-center justify-center shrink-0">
+              <div class="glass-card rounded-2xl p-4 flex items-center gap-3.5 sm:gap-4">
+                <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-champagne-500/20 border border-champagne-500/35 text-champagne-300 flex items-center justify-center shrink-0">
                   <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
                 </div>
-                <div>
-                  <p class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Headquarters</p>
-                  <p class="text-base font-bold text-white mt-0.5">Lagos, Nigeria</p>
+                <div class="min-w-0">
+                  <p class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">Headquarters</p>
+                  <p class="text-sm sm:text-base font-bold text-white mt-0.5">Lagos, Nigeria</p>
                 </div>
               </div>
             </div>
 
             <!-- Quick WhatsApp Direct-Chat CTA -->
-            <div class="pt-2">
-              <a href="https://wa.me/2348034292230?text=Hello%20Barody%20Consult%2C%20I%20would%20like%20to%20discuss%20a%20project%20for%20my%20business." target="_blank" rel="noopener noreferrer" class="w-full py-4 px-6 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm sm:text-base flex items-center justify-center gap-3 shadow-lg transition-all">
-                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+            <div class="pt-1">
+              <a href="https://wa.me/2348034292230?text=Hello%20Barody%20Consult%2C%20I%20would%20like%20to%20discuss%20a%20project%20for%20my%20business." target="_blank" rel="noopener noreferrer" class="w-full py-3.5 sm:py-4 px-5 sm:px-6 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm sm:text-base flex items-center justify-center gap-3 shadow-lg transition-all">
+                <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
                 <span>Chat Instantly on WhatsApp</span>
               </a>
             </div>
           </div>
 
           <!-- Right Column: Interactive Project Inquiry Form -->
-          <div class="lg:col-span-7 reveal">
-            <div class="glass-card rounded-3xl p-6 sm:p-8 lg:p-10 shadow-glass">
+          <div class="lg:col-span-7 reveal min-w-0">
+            <div class="glass-card rounded-3xl p-5 sm:p-8 lg:p-10 shadow-glass">
               <h3 class="text-xl sm:text-2xl font-bold text-white">Start Your Project Brief</h3>
               <p class="text-xs sm:text-sm text-slate-400 mt-1">Share your goals below and a Senior Consultant will prepare a tailored roadmap.</p>
 
-              <form id="main-contact-form" class="mt-6 space-y-5" novalidate>
-                <div class="grid sm:grid-cols-2 gap-5">
+              <form id="main-contact-form" class="mt-5 sm:mt-6 space-y-4 sm:space-y-5" novalidate>
+                <div class="grid sm:grid-cols-2 gap-4 sm:gap-5">
                   <div>
                     <label for="fullName" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Full Name *</label>
-                    <input type="text" id="fullName" name="fullName" required placeholder="e.g., Oluwaseun Adeyemi" class="w-full px-4 py-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-champagne-400 transition-colors" />
+                    <input type="text" id="fullName" name="fullName" required placeholder="e.g., Oluwaseun Adeyemi" class="w-full px-4 py-3 sm:py-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-champagne-400 transition-colors" />
                   </div>
                   <div>
                     <label for="companyName" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Company / Organization</label>
-                    <input type="text" id="companyName" name="companyName" placeholder="e.g., Smartwares N Products" class="w-full px-4 py-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-champagne-400 transition-colors" />
+                    <input type="text" id="companyName" name="companyName" placeholder="e.g., Smartwares N Products" class="w-full px-4 py-3 sm:py-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-champagne-400 transition-colors" />
                   </div>
                 </div>
 
-                <div class="grid sm:grid-cols-2 gap-5">
+                <div class="grid sm:grid-cols-2 gap-4 sm:gap-5">
                   <div>
                     <label for="emailAddress" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Work Email *</label>
-                    <input type="email" id="emailAddress" name="emailAddress" required placeholder="name@company.com" class="w-full px-4 py-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-champagne-400 transition-colors" />
+                    <input type="email" id="emailAddress" name="emailAddress" required placeholder="name@company.com" class="w-full px-4 py-3 sm:py-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-champagne-400 transition-colors" />
                   </div>
                   <div>
                     <label for="phoneNumber" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Phone / WhatsApp *</label>
-                    <input type="tel" id="phoneNumber" name="phoneNumber" required placeholder="+234 803 000 0000" class="w-full px-4 py-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-champagne-400 transition-colors" />
+                    <input type="tel" id="phoneNumber" name="phoneNumber" required placeholder="+234 803 000 0000" class="w-full px-4 py-3 sm:py-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-champagne-400 transition-colors" />
                   </div>
                 </div>
 
-                <div class="grid sm:grid-cols-2 gap-5">
+                <div class="grid sm:grid-cols-2 gap-4 sm:gap-5">
                   <div>
                     <label for="serviceInterest" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Primary Service *</label>
-                    <select id="serviceInterest" name="serviceInterest" class="w-full px-4 py-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 text-white text-sm focus:outline-none focus:border-champagne-400 transition-colors">
+                    <select id="serviceInterest" name="serviceInterest" class="w-full px-4 py-3 sm:py-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 text-white text-sm focus:outline-none focus:border-champagne-400 transition-colors">
                       <option value="Digital Marketing & Brand Growth">Digital Marketing &amp; Brand Growth</option>
                       <option value="Graphic Design & Visual Identity">Graphic Design &amp; Visual Identity</option>
                       <option value="Web Solutions & Digital Experiences">Web Solutions &amp; Digital Experiences</option>
@@ -977,7 +1003,7 @@
                   </div>
                   <div>
                     <label for="budgetRange" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Estimated Investment</label>
-                    <select id="budgetRange" name="budgetRange" class="w-full px-4 py-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 text-white text-sm focus:outline-none focus:border-champagne-400 transition-colors">
+                    <select id="budgetRange" name="budgetRange" class="w-full px-4 py-3 sm:py-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 text-white text-sm focus:outline-none focus:border-champagne-400 transition-colors">
                       <option value="₦50k – ₦150k">₦50,000 – ₦150,000</option>
                       <option value="₦150k – ₦350k">₦150,000 – ₦350,000</option>
                       <option value="₦350k – ₦750k">₦350,000 – ₦750,000</option>
@@ -989,13 +1015,13 @@
 
                 <div>
                   <label for="projectSummary" class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Project Objectives &amp; Timeline *</label>
-                  <textarea id="projectSummary" name="projectSummary" rows="4" required placeholder="Tell us about your brand, target goals, and desired launch timeline..." class="w-full px-4 py-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-champagne-400 transition-colors"></textarea>
+                  <textarea id="projectSummary" name="projectSummary" rows="4" required placeholder="Tell us about your brand, target goals, and desired launch timeline..." class="w-full px-4 py-3 sm:py-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 text-white placeholder-slate-500 text-sm focus:outline-none focus:border-champagne-400 transition-colors"></textarea>
                 </div>
 
                 <!-- Inline Validation / Confirmation Feedback Box -->
                 <div id="form-feedback" class="hidden rounded-2xl p-4 text-sm"></div>
 
-                <button type="submit" class="w-full gold-btn py-4 rounded-xl text-base font-bold tracking-wide cursor-pointer shadow-gold-sm">
+                <button type="submit" class="w-full gold-btn py-3.5 sm:py-4 rounded-xl text-sm sm:text-base font-bold tracking-wide cursor-pointer shadow-gold-sm">
                   Submit Project Inquiry
                 </button>
               </form>
@@ -1009,17 +1035,17 @@
   <!-- ===================================================================== -->
   <!-- POLISHED EXECUTIVE FOOTER                                             -->
   <!-- ===================================================================== -->
-  <footer class="bg-slateDark-950 border-t border-white/10 pt-16 pb-10 relative z-10">
+  <footer class="bg-slateDark-950 border-t border-white/10 pt-12 sm:pt-16 pb-10 relative z-10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+      <div class="grid md:grid-cols-2 lg:grid-cols-12 gap-8 sm:gap-10 pb-10 sm:pb-12 border-b border-white/10">
         <!-- Brand Bio with Uploaded Barody Logo -->
         <div class="lg:col-span-5 space-y-4">
           <div class="inline-flex items-center gap-3">
-            <div class="px-3.5 py-2 rounded-2xl bg-white shadow-gold-sm border border-champagne-500/35">
+            <div class="px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-2xl bg-white shadow-gold-sm border border-champagne-500/35">
               <img
                 src="a_clean_graphic_logo_image_on_a_transparent_backgr.png"
                 alt="Barody Consult Logo"
-                class="h-10 w-auto object-contain"
+                class="h-8 sm:h-10 w-auto max-w-[130px] object-contain"
                 onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
               />
               <span class="hidden font-black text-slateDark-950 text-base">barody</span>
@@ -1048,20 +1074,20 @@
           <h4 class="text-xs font-bold uppercase tracking-[0.2em] text-champagne-400">Direct Desk</h4>
           <ul class="space-y-2 text-sm text-slate-300">
             <li>Phone: <a href="tel:+2348034292230" class="text-champagne-300 hover:underline">+234 803 429 2230</a></li>
-            <li>Email: <a href="mailto:barodyconsult@gmail.com" class="text-champagne-300 hover:underline">barodyconsult@gmail.com</a></li>
+            <li>Email: <a href="mailto:barodyconsult@gmail.com" class="text-champagne-300 hover:underline break-all">barodyconsult@gmail.com</a></li>
             <li>Location: Lagos, Nigeria</li>
           </ul>
           <div class="pt-2">
-            <button onclick="openConsultationModal('Executive Discovery Call')" class="px-5 py-2.5 rounded-xl bg-slateDark-800 hover:bg-slateDark-700 border border-champagne-500/35 text-champagne-300 text-xs font-bold uppercase tracking-wider transition-all cursor-pointer">
+            <button type="button" onclick="openConsultationModal('Executive Discovery Call')" class="px-5 py-2.5 rounded-xl bg-slateDark-800 hover:bg-slateDark-700 border border-champagne-500/35 text-champagne-300 text-xs font-bold uppercase tracking-wider transition-all cursor-pointer">
               Schedule Discovery Call
             </button>
           </div>
         </div>
       </div>
 
-      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500 text-center sm:text-left">
         <p>© <span id="current-year">2026</span> Barody Consult. All rights reserved.</p>
-        <div class="flex items-center gap-6">
+        <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
           <a href="#services" class="hover:text-slate-300 transition-colors">Services</a>
           <a href="#portfolio" class="hover:text-slate-300 transition-colors">Portfolio</a>
           <a href="#ai-edge" class="hover:text-slate-300 transition-colors">AI Explorer</a>
@@ -1074,10 +1100,10 @@
   <!-- ===================================================================== -->
   <!-- INTERACTIVE MODALS & DRAWERS (Service Detail, Portfolio, Estimator)   -->
   <!-- ===================================================================== -->
-  <div id="modal-backdrop" class="fixed inset-0 z-50 hidden bg-slateDark-950/85 backdrop-blur-md flex items-center justify-center p-4 overflow-y-auto">
-    <div id="modal-container" class="relative w-full max-w-2xl glass-card rounded-3xl p-6 sm:p-8 shadow-glass border border-champagne-500/40 my-8 transform transition-all">
+  <div id="modal-backdrop" class="fixed inset-0 z-50 hidden bg-slateDark-950/85 backdrop-blur-md flex items-center justify-center p-3 sm:p-4 overflow-y-auto">
+    <div id="modal-container" class="relative w-full max-w-2xl glass-card rounded-3xl p-5 sm:p-8 shadow-glass border border-champagne-500/40 my-6 sm:my-8 transform transition-all max-h-[90vh] overflow-y-auto">
       <!-- Close Button -->
-      <button onclick="closeModal()" aria-label="Close Modal" class="absolute top-5 right-5 w-10 h-10 rounded-xl bg-slateDark-800 hover:bg-slateDark-700 text-slate-300 hover:text-white flex items-center justify-center border border-white/10 cursor-pointer">
+      <button type="button" onclick="closeModal()" aria-label="Close Modal" class="absolute top-4 right-4 sm:top-5 sm:right-5 w-10 h-10 rounded-xl bg-slateDark-800 hover:bg-slateDark-700 text-slate-300 hover:text-white flex items-center justify-center border border-white/10 cursor-pointer z-10">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
       </button>
 
@@ -1090,9 +1116,6 @@
   <!-- JAVASCRIPT APPLICATION LOGIC                                          -->
   <!-- ===================================================================== -->
   <script>
-    // -----------------------------------------------------------------------
-    // 1. DATA REPOSITORIES
-    // -----------------------------------------------------------------------
     const heroModes = {
       growth: {
         badge: 'Campaign Performance • Q4 Snapshot',
@@ -1198,7 +1221,6 @@
           <svg viewBox="0 0 400 230" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
             <rect width="400" height="230" fill="#0B1120"/>
             <circle cx="340" cy="40" r="95" fill="#D4AF37" fill-opacity="0.16"/>
-            <!-- Institutional Card 1 -->
             <rect x="28" y="28" width="165" height="174" rx="14" fill="#1E293B" stroke="#D4AF37" stroke-opacity="0.45"/>
             <circle cx="94" cy="74" r="10" fill="#FFFFFF"/>
             <circle cx="126" cy="74" r="10" fill="#FFFFFF"/>
@@ -1207,7 +1229,6 @@
             <text x="110" y="134" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-weight="800" font-size="11" letter-spacing="2">BRITISH COUNCIL</text>
             <text x="110" y="149" text-anchor="middle" fill="#FDE68A" font-family="sans-serif" font-size="8" letter-spacing="1.5">NIGERIA OUTREACH</text>
             <rect x="60" y="168" width="100" height="6" rx="3" fill="#D4AF37" fill-opacity="0.8"/>
-            <!-- Campaign Toolkit Mockup 2 -->
             <rect x="210" y="20" width="162" height="190" rx="14" fill="url(#goldFlyerGrad)" stroke="#FDE68A" stroke-opacity="0.5"/>
             <text x="226" y="48" fill="#0B1120" font-family="sans-serif" font-weight="800" font-size="9" letter-spacing="1.5">GLOBAL SKILLS FORUM</text>
             <text x="226" y="72" fill="#0B1120" font-family="serif" font-weight="700" font-size="17">Future Leaders</text>
@@ -1236,21 +1257,18 @@
         svgMockup: `
           <svg viewBox="0 0 400 230" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
             <rect width="400" height="230" fill="#0B1120"/>
-            <!-- Browser / Catalog Window -->
             <rect x="24" y="20" width="352" height="190" rx="14" fill="#111827" stroke="#D4AF37" stroke-opacity="0.4"/>
             <rect x="24" y="20" width="352" height="26" rx="14" fill="#1E293B"/>
             <circle cx="42" cy="33" r="4" fill="#F43F5E"/>
             <circle cx="55" cy="33" r="4" fill="#FDE68A"/>
             <circle cx="68" cy="33" r="4" fill="#34D399"/>
             <rect x="115" y="27" width="170" height="12" rx="6" fill="#0B1120"/>
-            <!-- Hero Banner inside Catalog -->
             <rect x="40" y="58" width="200" height="136" rx="10" fill="#1E293B"/>
             <text x="54" y="86" fill="#FDE68A" font-family="sans-serif" font-size="8" font-weight="800" letter-spacing="1.5">SMARTWARES N PRODUCTS</text>
             <text x="54" y="108" fill="#FFFFFF" font-family="serif" font-size="16" font-weight="700">Modern Home Suite</text>
             <text x="54" y="126" fill="#94A3B8" font-family="sans-serif" font-size="8">Engineered for everyday excellence.</text>
             <rect x="54" y="144" width="90" height="24" rx="6" fill="#D4AF37"/>
             <text x="99" y="159" text-anchor="middle" fill="#0B1120" font-family="sans-serif" font-weight="800" font-size="8">VIEW CATALOG</text>
-            <!-- Product Card Right -->
             <rect x="252" y="58" width="108" height="136" rx="10" fill="#0F172A" stroke="#D4AF37" stroke-opacity="0.3"/>
             <rect x="284" y="76" width="44" height="56" rx="8" fill="url(#applianceGoldGrad)"/>
             <circle cx="306" cy="104" r="12" fill="#0B1120" stroke="#FFFFFF" stroke-width="1.5"/>
@@ -1302,22 +1320,17 @@
           <svg viewBox="0 0 400 230" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
             <rect width="400" height="230" fill="#0B1120"/>
             <rect x="30" y="24" width="340" height="182" rx="16" fill="#111827" stroke="#D4AF37" stroke-opacity="0.4"/>
-            <!-- Chat Bubble Left -->
             <rect x="48" y="44" width="195" height="34" rx="10" fill="#1E293B"/>
             <text x="60" y="64" fill="#E2E8F0" font-family="sans-serif" font-size="9">Is the Smartwares Air Fryer in stock?</text>
-            <!-- AI Response Right -->
             <rect x="125" y="90" width="227" height="52" rx="10" fill="#D4AF37" fill-opacity="0.16" stroke="#FDE68A" stroke-opacity="0.5"/>
             <text x="139" y="110" fill="#FDE68A" font-family="sans-serif" font-weight="800" font-size="8">BARODY AI CONCIERGE • INSTANT</text>
             <text x="139" y="126" fill="#FFFFFF" font-family="sans-serif" font-size="9">Yes! Available for same-day Lagos delivery.</text>
-            <!-- Bottom Metrics Strip -->
             <rect x="48" y="156" width="96" height="34" rx="8" fill="#0B1120"/>
             <text x="96" y="172" text-anchor="middle" fill="#D4AF37" font-family="sans-serif" font-weight="800" font-size="11">3.1 sec</text>
             <text x="96" y="183" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="7">AVG RESPONSE</text>
-
             <rect x="152" y="156" width="96" height="34" rx="8" fill="#0B1120"/>
             <text x="200" y="172" text-anchor="middle" fill="#34D399" font-family="sans-serif" font-weight="800" font-size="11">76%</text>
             <text x="200" y="183" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="7">AUTO-RESOLVED</text>
-
             <rect x="256" y="156" width="96" height="34" rx="8" fill="#0B1120"/>
             <text x="304" y="172" text-anchor="middle" fill="#FDE68A" font-family="sans-serif" font-weight="800" font-size="11">24/7</text>
             <text x="304" y="183" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="7">UPTIME COVERAGE</text>
@@ -1343,7 +1356,6 @@
             <rect x="64" y="114" width="75" height="68" rx="8" fill="#1E293B"/>
             <text x="101" y="146" text-anchor="middle" fill="#D4AF37" font-family="sans-serif" font-weight="800" font-size="14">45K+</text>
             <text x="101" y="162" text-anchor="middle" fill="#94A3B8" font-family="sans-serif" font-size="7">YOUTH REACHED</text>
-
             <rect x="150" y="114" width="160" height="68" rx="8" fill="#1E293B"/>
             <rect x="166" y="152" width="18" height="18" rx="3" fill="#D4AF37" fill-opacity="0.45"/>
             <rect x="194" y="140" width="18" height="30" rx="3" fill="#D4AF37" fill-opacity="0.7"/>
@@ -1368,7 +1380,6 @@
             <text x="48" y="52" fill="#FDE68A" font-family="sans-serif" font-weight="800" font-size="9" letter-spacing="1.5">SUMMIT CAMPAIGN • LIVE ROAS</text>
             <text x="48" y="80" fill="#FFFFFF" font-family="sans-serif" font-weight="800" font-size="22">4.6x ROAS</text>
             <text x="172" y="78" fill="#34D399" font-family="sans-serif" font-weight="700" font-size="11">▲ +295% Registrations</text>
-            <!-- Growth Curve -->
             <path d="M48 176 Q 115 168, 165 138 T 275 102 T 350 62" fill="none" stroke="#D4AF37" stroke-width="3.5" stroke-linecap="round"/>
             <circle cx="350" cy="62" r="5" fill="#FDE68A"/>
             <line x1="48" y1="184" x2="352" y2="184" stroke="#334155" stroke-width="1"/>
@@ -1430,9 +1441,6 @@
       }
     };
 
-    // -----------------------------------------------------------------------
-    // 2. HERO INTERACTIVE PREVIEW TABS
-    // -----------------------------------------------------------------------
     function renderHeroPreview(modeKey) {
       const data = heroModes[modeKey];
       const container = document.getElementById('hero-preview-body');
@@ -1440,9 +1448,9 @@
 
       const barsHtml = data.bars.map(b => `
         <div>
-          <div class="flex justify-between text-xs font-medium mb-1.5">
-            <span class="text-slate-300">${b.label}</span>
-            <span class="text-champagne-300 font-bold">${b.val}</span>
+          <div class="flex justify-between text-xs font-medium mb-1.5 gap-2">
+            <span class="text-slate-300 truncate">${b.label}</span>
+            <span class="text-champagne-300 font-bold shrink-0">${b.val}</span>
           </div>
           <div class="w-full h-2 rounded-full bg-slateDark-950 overflow-hidden border border-white/5">
             <div class="h-full rounded-full bg-gradient-to-r from-champagne-600 via-champagne-500 to-champagne-300 transition-all duration-500" style="width: ${b.width}"></div>
@@ -1452,10 +1460,10 @@
 
       container.innerHTML = `
         <div class="p-4 rounded-2xl bg-slateDark-950/80 border border-champagne-500/25">
-          <span class="text-[11px] font-bold uppercase tracking-wider text-champagne-400">${data.badge}</span>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-champagne-400 block truncate">${data.badge}</span>
           <div class="mt-2 flex items-baseline justify-between gap-2">
             <span class="text-xs text-slate-400">${data.metricLabel}</span>
-            <span class="text-3xl font-extrabold gold-gradient-text">${data.metricValue}</span>
+            <span class="text-2xl sm:text-3xl font-extrabold gold-gradient-text shrink-0">${data.metricValue}</span>
           </div>
           <p class="text-xs text-slate-300 mt-2 leading-relaxed">${data.subtext}</p>
         </div>
@@ -1477,9 +1485,6 @@
       });
     });
 
-    // -----------------------------------------------------------------------
-    // 3. PORTFOLIO RENDER & FILTERING
-    // -----------------------------------------------------------------------
     function renderPortfolio(filter = 'all') {
       const grid = document.getElementById('portfolio-grid');
       if (!grid) return;
@@ -1491,24 +1496,23 @@
       grid.innerHTML = filtered.map(project => `
         <article class="glass-card glass-card-hover rounded-3xl overflow-hidden flex flex-col justify-between group">
           <div>
-            <!-- Bespoke SVG Visual Mockup -->
-            <div class="relative h-52 bg-slateDark-950 border-b border-white/10 overflow-hidden">
+            <div class="relative h-48 sm:h-52 bg-slateDark-950 border-b border-white/10 overflow-hidden">
               ${project.svgMockup}
-              <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full text-[11px] font-bold bg-slateDark-950/90 text-champagne-300 border border-champagne-500/35 backdrop-blur-md">
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full text-[11px] font-bold bg-slateDark-950/90 text-champagne-300 border border-champagne-500/35 backdrop-blur-md">
                 ${project.categoryLabel}
               </span>
             </div>
 
-            <div class="p-6">
+            <div class="p-5 sm:p-6">
               <p class="text-xs font-semibold text-champagne-400">${project.client}</p>
-              <h3 class="text-lg font-bold text-white mt-1.5 group-hover:text-champagne-300 transition-colors">${project.title}</h3>
-              <p class="text-xs sm:text-sm text-slate-300 mt-2.5 line-clamp-2 leading-relaxed">${project.solution}</p>
+              <h3 class="text-base sm:text-lg font-bold text-white mt-1.5 group-hover:text-champagne-300 transition-colors">${project.title}</h3>
+              <p class="text-xs sm:text-sm text-slate-300 mt-2 line-clamp-2 leading-relaxed">${project.solution}</p>
             </div>
           </div>
 
-          <div class="px-6 pb-6 pt-3 border-t border-white/10 flex items-center justify-between gap-3">
+          <div class="px-5 sm:px-6 pb-5 sm:pb-6 pt-3 border-t border-white/10 flex items-center justify-between gap-3">
             <span class="text-xs font-bold text-emerald-400">${project.metric}</span>
-            <button onclick="openCaseStudyModal('${project.id}')" class="text-xs font-bold text-champagne-300 hover:text-white flex items-center gap-1 cursor-pointer">
+            <button type="button" onclick="openCaseStudyModal('${project.id}')" class="text-xs font-bold text-champagne-300 hover:text-white flex items-center gap-1 cursor-pointer shrink-0">
               <span>Case Study</span>
               <span>→</span>
             </button>
@@ -1529,20 +1533,17 @@
       });
     });
 
-    // -----------------------------------------------------------------------
-    // 4. BUSINESS GROWTH & AI READINESS EXPLORER
-    // -----------------------------------------------------------------------
     function renderRoadmap(goalKey) {
       const data = roadmapGoalsData[goalKey];
       const output = document.getElementById('roadmap-output');
       if (!data || !output) return;
 
       const phasesHtml = data.phases.map((p, idx) => `
-        <div class="p-4 rounded-xl bg-slateDark-900/90 border border-white/10 flex items-start gap-3.5">
+        <div class="p-3.5 sm:p-4 rounded-xl bg-slateDark-900/90 border border-white/10 flex items-start gap-3">
           <div class="w-7 h-7 rounded-lg bg-champagne-500/20 border border-champagne-500/40 text-champagne-300 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">
             0${idx + 1}
           </div>
-          <div>
+          <div class="min-w-0">
             <p class="font-bold text-white text-sm">${p.step}</p>
             <p class="text-xs text-slate-300 mt-1 leading-relaxed">${p.desc}</p>
           </div>
@@ -1563,7 +1564,7 @@
 
         <div class="mt-6 p-4 rounded-xl bg-champagne-500/15 border border-champagne-500/35 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <p class="text-xs sm:text-sm font-semibold text-champagne-200">${data.outcome}</p>
-          <button onclick="openConsultationModal('${data.ctaService}')" class="gold-btn px-5 py-2.5 rounded-xl text-xs font-bold whitespace-nowrap cursor-pointer">
+          <button type="button" onclick="openConsultationModal('${data.ctaService}')" class="gold-btn px-5 py-2.5 rounded-xl text-xs font-bold whitespace-nowrap cursor-pointer w-full sm:w-auto text-center">
             Deploy This Roadmap
           </button>
         </div>
@@ -1582,9 +1583,6 @@
       });
     });
 
-    // -----------------------------------------------------------------------
-    // 5. MODAL CONTROLLERS (Service Detail, Case Study, Estimator, Booking)
-    // -----------------------------------------------------------------------
     const modalBackdrop = document.getElementById('modal-backdrop');
     const modalContent = document.getElementById('modal-content');
 
@@ -1615,22 +1613,22 @@
 
       const listHtml = s.deliverables.map(item => `
         <li class="flex items-start gap-2.5 text-sm text-slate-200">
-          <span class="text-champagne-400 font-bold mt-0.5">✓</span>
+          <span class="text-champagne-400 font-bold mt-0.5 shrink-0">✓</span>
           <span>${item}</span>
         </li>
       `).join('');
 
       showModal(`
         <span class="text-xs font-bold uppercase tracking-widest text-champagne-400">${s.tag}</span>
-        <h3 class="text-2xl font-bold text-white mt-2 pr-8">${s.title}</h3>
+        <h3 class="text-xl sm:text-2xl font-bold text-white mt-2 pr-10">${s.title}</h3>
         <p class="text-sm text-slate-300 mt-3 leading-relaxed">${s.overview}</p>
 
-        <div class="mt-6 p-5 rounded-2xl bg-slateDark-950/90 border border-white/10">
+        <div class="mt-5 p-4 sm:p-5 rounded-2xl bg-slateDark-950/90 border border-white/10">
           <p class="text-xs font-bold uppercase tracking-wider text-champagne-300 mb-3">Key Deliverables Included</p>
           <ul class="space-y-2.5">${listHtml}</ul>
         </div>
 
-        <div class="mt-5 grid sm:grid-cols-2 gap-4 text-xs">
+        <div class="mt-4 grid sm:grid-cols-2 gap-3.5 text-xs">
           <div class="p-3.5 rounded-xl bg-white/5 border border-white/10">
             <span class="text-slate-400 block">Typical Delivery Timeline</span>
             <span class="text-white font-bold mt-1 block">${s.timeline}</span>
@@ -1641,11 +1639,11 @@
           </div>
         </div>
 
-        <div class="mt-7 flex flex-col sm:flex-row gap-3">
-          <button onclick="openConsultationModal('${s.tag.split('• ')[1]}')" class="flex-1 gold-btn py-3.5 rounded-xl text-sm font-bold cursor-pointer">
+        <div class="mt-6 flex flex-col sm:flex-row gap-3">
+          <button type="button" onclick="openConsultationModal('${s.tag.split('• ')[1]}')" class="flex-1 gold-btn py-3.5 rounded-xl text-sm font-bold cursor-pointer">
             Book Consultation for This Service
           </button>
-          <button onclick="closeModal()" class="px-6 py-3.5 rounded-xl bg-slateDark-800 text-slate-300 hover:text-white text-sm font-semibold cursor-pointer">
+          <button type="button" onclick="closeModal()" class="px-6 py-3.5 rounded-xl bg-slateDark-800 text-slate-300 hover:text-white text-sm font-semibold cursor-pointer">
             Close
           </button>
         </div>
@@ -1658,10 +1656,10 @@
 
       showModal(`
         <span class="text-xs font-bold uppercase tracking-widest text-champagne-400">${p.categoryLabel} • Case Study</span>
-        <h3 class="text-2xl font-bold text-white mt-2 pr-8">${p.title}</h3>
+        <h3 class="text-xl sm:text-2xl font-bold text-white mt-2 pr-10">${p.title}</h3>
         <p class="text-xs text-slate-400 mt-1">Client: <strong class="text-slate-200">${p.client}</strong></p>
 
-        <div class="mt-5 rounded-2xl overflow-hidden border border-champagne-500/35 h-52">
+        <div class="mt-4 rounded-2xl overflow-hidden border border-champagne-500/35 h-44 sm:h-52">
           ${p.svgMockup}
         </div>
 
@@ -1676,15 +1674,15 @@
           </div>
           <div class="p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30">
             <p class="text-xs font-bold uppercase tracking-wider text-emerald-300">Measurable Outcome</p>
-            <p class="text-base font-extrabold text-white mt-0.5">${p.metric}</p>
+            <p class="text-sm sm:text-base font-extrabold text-white mt-0.5">${p.metric}</p>
           </div>
         </div>
 
         <div class="mt-6 flex flex-col sm:flex-row gap-3">
-          <button onclick="openConsultationModal('Similar to: ${p.title}')" class="flex-1 gold-btn py-3.5 rounded-xl text-sm font-bold cursor-pointer">
+          <button type="button" onclick="openConsultationModal('Similar to: ${p.title}')" class="flex-1 gold-btn py-3.5 rounded-xl text-sm font-bold cursor-pointer">
             Request Similar Results
           </button>
-          <button onclick="closeModal()" class="px-6 py-3.5 rounded-xl bg-slateDark-800 text-slate-300 hover:text-white text-sm font-semibold cursor-pointer">
+          <button type="button" onclick="closeModal()" class="px-6 py-3.5 rounded-xl bg-slateDark-800 text-slate-300 hover:text-white text-sm font-semibold cursor-pointer">
             Close
           </button>
         </div>
@@ -1694,52 +1692,52 @@
     function openEstimatorModal() {
       showModal(`
         <span class="text-xs font-bold uppercase tracking-widest text-champagne-400">Interactive Scope Builder</span>
-        <h3 class="text-2xl font-bold text-white mt-2 pr-8">Project Scope &amp; Investment Estimator</h3>
+        <h3 class="text-xl sm:text-2xl font-bold text-white mt-2 pr-10">Project Scope &amp; Investment Estimator</h3>
         <p class="text-xs sm:text-sm text-slate-300 mt-1">Engagements start from <strong class="text-champagne-300">₦50,000</strong>. Select deliverables and delivery pace to view an estimated investment range.</p>
 
         <div class="mt-5 space-y-2.5" id="estimator-options">
-          <label class="flex items-center justify-between p-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 hover:border-champagne-500/45 cursor-pointer">
-            <div class="flex items-center gap-3">
-              <input type="checkbox" value="50000" data-weeks="1" data-name="Brand Identity & Promo Flyers" class="est-check w-4 h-4 accent-amber-400" checked onchange="recalculateEstimate()" />
-              <div>
+          <label class="flex items-start sm:items-center justify-between gap-3 p-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 hover:border-champagne-500/45 cursor-pointer">
+            <div class="flex items-start sm:items-center gap-3 min-w-0">
+              <input type="checkbox" value="50000" data-weeks="1" data-name="Brand Identity & Promo Flyers" class="est-check w-4 h-4 accent-amber-400 mt-1 sm:mt-0 shrink-0" checked onchange="recalculateEstimate()" />
+              <div class="min-w-0">
                 <p class="text-sm font-bold text-white">Graphic Design &amp; Visual Identity</p>
                 <p class="text-xs text-slate-400">Logo suite, promotional flyers, social templates &amp; brand guide</p>
               </div>
             </div>
-            <span class="text-xs font-bold text-champagne-300">From ₦50k</span>
+            <span class="text-xs font-bold text-champagne-300 shrink-0">From ₦50k</span>
           </label>
 
-          <label class="flex items-center justify-between p-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 hover:border-champagne-500/45 cursor-pointer">
-            <div class="flex items-center gap-3">
-              <input type="checkbox" value="100000" data-weeks="2" data-name="Digital Marketing & Paid Ads" class="est-check w-4 h-4 accent-amber-400" onchange="recalculateEstimate()" />
-              <div>
+          <label class="flex items-start sm:items-center justify-between gap-3 p-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 hover:border-champagne-500/45 cursor-pointer">
+            <div class="flex items-start sm:items-center gap-3 min-w-0">
+              <input type="checkbox" value="100000" data-weeks="2" data-name="Digital Marketing & Paid Ads" class="est-check w-4 h-4 accent-amber-400 mt-1 sm:mt-0 shrink-0" onchange="recalculateEstimate()" />
+              <div class="min-w-0">
                 <p class="text-sm font-bold text-white">Digital Marketing &amp; Brand Growth</p>
                 <p class="text-xs text-slate-400">Campaign strategy, ad creatives &amp; conversion optimization</p>
               </div>
             </div>
-            <span class="text-xs font-bold text-champagne-300">From ₦100k</span>
+            <span class="text-xs font-bold text-champagne-300 shrink-0">From ₦100k</span>
           </label>
 
-          <label class="flex items-center justify-between p-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 hover:border-champagne-500/45 cursor-pointer">
-            <div class="flex items-center gap-3">
-              <input type="checkbox" value="150000" data-weeks="2" data-name="AI Customer Support & Automation" class="est-check w-4 h-4 accent-amber-400" onchange="recalculateEstimate()" />
-              <div>
+          <label class="flex items-start sm:items-center justify-between gap-3 p-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 hover:border-champagne-500/45 cursor-pointer">
+            <div class="flex items-start sm:items-center gap-3 min-w-0">
+              <input type="checkbox" value="150000" data-weeks="2" data-name="AI Customer Support & Automation" class="est-check w-4 h-4 accent-amber-400 mt-1 sm:mt-0 shrink-0" onchange="recalculateEstimate()" />
+              <div class="min-w-0">
                 <p class="text-sm font-bold text-white">AI Support &amp; Business Automation</p>
                 <p class="text-xs text-slate-400">24/7 AI WhatsApp &amp; web concierge + automated lead capture</p>
               </div>
             </div>
-            <span class="text-xs font-bold text-champagne-300">From ₦150k</span>
+            <span class="text-xs font-bold text-champagne-300 shrink-0">From ₦150k</span>
           </label>
 
-          <label class="flex items-center justify-between p-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 hover:border-champagne-500/45 cursor-pointer">
-            <div class="flex items-center gap-3">
-              <input type="checkbox" value="200000" data-weeks="3" data-name="Modern Business Website" class="est-check w-4 h-4 accent-amber-400" onchange="recalculateEstimate()" />
-              <div>
+          <label class="flex items-start sm:items-center justify-between gap-3 p-3.5 rounded-xl bg-slateDark-950/90 border border-white/10 hover:border-champagne-500/45 cursor-pointer">
+            <div class="flex items-start sm:items-center gap-3 min-w-0">
+              <input type="checkbox" value="200000" data-weeks="3" data-name="Modern Business Website" class="est-check w-4 h-4 accent-amber-400 mt-1 sm:mt-0 shrink-0" onchange="recalculateEstimate()" />
+              <div class="min-w-0">
                 <p class="text-sm font-bold text-white">Web Solutions &amp; Digital Experiences</p>
                 <p class="text-xs text-slate-400">Responsive UI/UX, SEO &amp; local/global payment integration</p>
               </div>
             </div>
-            <span class="text-xs font-bold text-champagne-300">From ₦200k</span>
+            <span class="text-xs font-bold text-champagne-300 shrink-0">From ₦200k</span>
           </label>
         </div>
 
@@ -1755,7 +1753,7 @@
         <div class="mt-5 p-4 rounded-2xl bg-champagne-500/15 border border-champagne-500/40 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
             <p class="text-xs text-slate-300">Estimated Investment Range (Starts from ₦50,000)</p>
-            <p id="est-total" class="text-xl sm:text-2xl font-extrabold gold-gradient-text">₦50,000 – ₦70,000</p>
+            <p id="est-total" class="text-lg sm:text-2xl font-extrabold gold-gradient-text">₦50,000 – ₦70,000</p>
           </div>
           <div class="sm:text-right">
             <p class="text-xs text-slate-300">Est. Delivery</p>
@@ -1764,10 +1762,10 @@
         </div>
 
         <div class="mt-6 flex flex-col sm:flex-row gap-3">
-          <button onclick="applyEstimateToConsultation()" class="flex-1 gold-btn py-3.5 rounded-xl text-sm font-bold cursor-pointer">
+          <button type="button" onclick="applyEstimateToConsultation()" class="flex-1 gold-btn py-3.5 rounded-xl text-sm font-bold cursor-pointer">
             Lock In Scope &amp; Request Quote
           </button>
-          <button onclick="closeModal()" class="px-6 py-3.5 rounded-xl bg-slateDark-800 text-slate-300 hover:text-white text-sm font-semibold cursor-pointer">
+          <button type="button" onclick="closeModal()" class="px-6 py-3.5 rounded-xl bg-slateDark-800 text-slate-300 hover:text-white text-sm font-semibold cursor-pointer">
             Close
           </button>
         </div>
@@ -1806,9 +1804,6 @@
       openConsultationModal(summary);
     }
 
-    // -----------------------------------------------------------------------
-    // HELPER: DISPATCH TO BARODYCONSULT@GMAIL.COM + GENERATE HANDOFF LINKS
-    // -----------------------------------------------------------------------
     async function dispatchInquiryToBarody(payload) {
       const refId = `BC-${Math.floor(1000 + Math.random() * 9000)}`;
       const subjectLine = `New Barody Consult Inquiry — ${payload.service} (${refId})`;
@@ -1830,9 +1825,8 @@
       const whatsappText = `Hello Barody Consult, I just submitted a consultation request (${refId}).\n\n*Name:* ${payload.name}\n*Company:* ${payload.company || 'N/A'}\n*Service:* ${payload.service}\n*Brief:* ${payload.notes}`;
       const whatsappUrl = `https://wa.me/2348034292230?text=${encodeURIComponent(whatsappText)}`;
 
-      let liveDelivered = false;
       try {
-        const response = await fetch('https://formsubmit.co/ajax/barodyconsult@gmail.com', {
+        await fetch('https://formsubmit.co/ajax/barodyconsult@gmail.com', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -1852,24 +1846,20 @@
             Project_Brief: payload.notes
           })
         });
-        if (response.ok) {
-          liveDelivered = true;
-        }
       } catch (err) {
-        // Fallback gracefully in local/sandboxed preview environments
-        liveDelivered = false;
+        // Fallback links remain available below
       }
 
-      return { refId, mailtoUrl, whatsappUrl, liveDelivered };
+      return { refId, mailtoUrl, whatsappUrl };
     }
 
     function openConsultationModal(prefillTopic = 'General Strategy Consultation') {
-      // Close mobile menu if open
       document.getElementById('mobile-menu').classList.add('hidden');
+      document.getElementById('mobile-menu-btn').setAttribute('aria-expanded', 'false');
 
       showModal(`
         <span class="text-xs font-bold uppercase tracking-widest text-champagne-400">Executive Desk • Lagos</span>
-        <h3 class="text-2xl font-bold text-white mt-2 pr-8">Book Your Strategy Consultation</h3>
+        <h3 class="text-xl sm:text-2xl font-bold text-white mt-2 pr-10">Book Your Strategy Consultation</h3>
         <p class="text-xs sm:text-sm text-slate-300 mt-1">Selected Focus: <span class="text-champagne-300 font-semibold">${prefillTopic}</span></p>
 
         <form id="modal-booking-form" class="mt-5 space-y-4">
@@ -1961,7 +1951,6 @@
             <p class="font-bold text-white text-sm">Consultation Request Logged — Ref #${result.refId}</p>
             <p class="mt-1 text-slate-200">
               Thank you, <strong>${name}</strong>. Your inquiry for <strong>${prefillTopic}</strong> has been dispatched to <strong>barodyconsult@gmail.com</strong>.
-              <span class="block text-[11px] text-champagne-200 mt-1">(Note: On your very first live submission, open the one-time FormSubmit activation link sent to barodyconsult@gmail.com to enable automatic inbox delivery.)</span>
             </p>
           </div>
           <div class="grid sm:grid-cols-2 gap-2.5 pt-1">
@@ -1978,9 +1967,6 @@
       });
     }
 
-    // -----------------------------------------------------------------------
-    // 6. MAIN CONTACT FORM VALIDATION & INSTANT FEEDBACK
-    // -----------------------------------------------------------------------
     const mainForm = document.getElementById('main-contact-form');
     if (mainForm) {
       mainForm.addEventListener('submit', async (e) => {
@@ -2019,14 +2005,13 @@
         submitBtn.disabled = false;
         submitBtn.textContent = originalText;
 
-        feedback.className = 'rounded-2xl p-5 text-sm bg-emerald-500/15 border border-emerald-500/40 text-emerald-100 leading-relaxed space-y-3';
+        feedback.className = 'rounded-2xl p-4 sm:p-5 text-sm bg-emerald-500/15 border border-emerald-500/40 text-emerald-100 leading-relaxed space-y-3';
         feedback.innerHTML = `
           <div class="flex items-start gap-3">
-            <span class="text-lg text-emerald-300">✓</span>
+            <span class="text-lg text-emerald-300 shrink-0">✓</span>
             <div>
               <p class="font-bold text-white">Project Brief Dispatched — Reference #${result.refId}</p>
               <p class="mt-1 text-slate-200">Thank you, <strong>${fullName}</strong>. Your inquiry for <strong>${service}</strong> has been queued for <strong>barodyconsult@gmail.com</strong>. A Senior Consultant will follow up within 2 business hours.</p>
-              <p class="text-xs text-champagne-200 mt-1">(First-time live setup: click the one-time FormSubmit activation link sent to barodyconsult@gmail.com to authorize inbox delivery.)</p>
             </div>
           </div>
           <div class="grid sm:grid-cols-2 gap-3 pt-1">
@@ -2043,9 +2028,6 @@
       });
     }
 
-    // -----------------------------------------------------------------------
-    // 7. MOBILE MENU & SCROLL REVEAL INITIALIZATION
-    // -----------------------------------------------------------------------
     const mobileBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
     const iconOpen = document.getElementById('menu-icon-open');
@@ -2054,6 +2036,7 @@
     mobileBtn.addEventListener('click', () => {
       const isHidden = mobileMenu.classList.contains('hidden');
       mobileMenu.classList.toggle('hidden');
+      mobileBtn.setAttribute('aria-expanded', String(isHidden));
       iconOpen.classList.toggle('hidden', isHidden);
       iconClose.classList.toggle('hidden', !isHidden);
     });
@@ -2061,28 +2044,48 @@
     document.querySelectorAll('.mobile-nav-link').forEach(link => {
       link.addEventListener('click', () => {
         mobileMenu.classList.add('hidden');
+        mobileBtn.setAttribute('aria-expanded', 'false');
         iconOpen.classList.remove('hidden');
         iconClose.classList.add('hidden');
       });
     });
 
-    // Scroll Reveal Intersection Observer
-    const revealObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12 });
+    // Responsive Scroll Reveal with near-zero threshold & fallback so tall mobile sections never stay invisible
+    function initScrollReveal() {
+      const revealEls = Array.from(document.querySelectorAll('.reveal'));
+      const isMobile = window.innerWidth < 768;
 
-    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+      if (!('IntersectionObserver' in window) || isMobile) {
+        revealEls.forEach(el => el.classList.add('visible'));
+        return;
+      }
 
-    // Initialize Dynamic Sections on Load
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.02, rootMargin: '0px 0px -20px 0px' });
+
+      revealEls.forEach(el => revealObserver.observe(el));
+
+      setTimeout(() => {
+        revealEls.forEach(el => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < window.innerHeight + 120) {
+            el.classList.add('visible');
+          }
+        });
+      }, 400);
+    }
+
     window.addEventListener('DOMContentLoaded', () => {
       renderHeroPreview('growth');
       renderPortfolio('all');
       renderRoadmap('sales');
+      initScrollReveal();
       document.getElementById('current-year').textContent = new Date().getFullYear();
     });
   </script>
